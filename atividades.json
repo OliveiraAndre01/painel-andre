@@ -1,0 +1,361 @@
+{
+  "atualizado_em": "2026-12-02T18:34:00.000Z",
+  "atividades": [
+    {
+      "atualizado_em": "2026-12-02T16:21:00.000Z",
+      "categoria": "Projeto",
+      "concluida_em": "2026-12-02",
+      "criado_em": "2026-12-02T16:21:00.000Z",
+      "etapas": [
+        {
+          "data": "2026-12-02",
+          "feita": true,
+          "texto": "Levantamento de central, sensores e acessórios, só com equipamentos em linha"
+        }
+      ],
+      "foco_em": null,
+      "inicio": "2026-12-02",
+      "para": "Alex (time de projeto)",
+      "prazo": "2026-12-02",
+      "prioridade": "media",
+      "progresso": 100,
+      "proxima_etapa": "Levantamento da central, sensores e acessórios, só com equipamentos em linha de produção (nada descontinuado).",
+      "status": "concluida",
+      "titulo": "B.O.M. de sistema de alarme completo para o time de projeto",
+      "id": "bom-alarme-alex"
+    },
+    {
+      "atualizado_em": "2026-12-02T16:11:30.000Z",
+      "categoria": "Projeto",
+      "concluida_em": "2026-11-23",
+      "criado_em": "2026-12-02T14:40:00.000Z",
+      "etapas": [
+        {
+          "data": "2026-11-23",
+          "feita": true,
+          "texto": "Levantamento entregue no mesmo dia do pedido"
+        }
+      ],
+      "foco_em": null,
+      "inicio": "2026-11-23",
+      "para": null,
+      "prazo": "2026-11-23",
+      "prioridade": "media",
+      "progresso": 100,
+      "proxima_etapa": "Entregue no mesmo dia em que foi solicitado.",
+      "status": "concluida",
+      "titulo": "B.O.M. da central de alarme alternativa (Hikvision e Intelbras)",
+      "id": "bom-central"
+    },
+    {
+      "atualizado_em": "2026-12-02T18:34:00.000Z",
+      "categoria": "Projeto",
+      "concluida_em": null,
+      "criado_em": "2026-12-02T14:57:00.000Z",
+      "etapas": [
+        {
+          "data": "2026-12-02",
+          "feita": true,
+          "texto": "Câmera da base da Kes colocada em produção e adicionada ao HikCentral"
+        },
+        {
+          "data": "2026-12-02",
+          "feita": true,
+          "texto": "Configurações do dispositivo verificadas; captura de dados iniciada por volta de 12h (etapa 1)"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Consolidar perda de pacotes, perda de frames e delay de 02/12 (~12h) a 03/12 (~15h)"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Aplicar a nova configuração de 898 kbps"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Marcar a data para verificar os resultados"
+        }
+      ],
+      "foco_em": null,
+      "inicio": "2026-12-02",
+      "para": "Time da ALDAK",
+      "prazo": "2026-12-04",
+      "prioridade": "media",
+      "progresso": 50,
+      "proxima_etapa": "Etapa 1 (captura) concluída. Agora: consolidar perda de pacotes, frames e delay de 02/12 a 03/12, aplicar 898 kbps e marcar a verificação dos resultados.",
+      "status": "em_andamento",
+      "titulo": "Câmera de testes em rede LTE (com a ALDAK)",
+      "id": "camera-lte-udac"
+    },
+    {
+      "atualizado_em": "2026-12-02T16:17:00.000Z",
+      "categoria": "Projeto",
+      "concluida_em": null,
+      "criado_em": "2026-12-02T16:17:00.000Z",
+      "etapas": [
+        {
+          "data": null,
+          "feita": true,
+          "texto": "Testes de intrusão e levantamento dos problemas"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Corrigir os problemas encontrados"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Melhorias de lente"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Melhorias de throughput"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Melhorias de qualidade de imagem noturna"
+        }
+      ],
+      "foco_em": null,
+      "inicio": "2026-12-03",
+      "para": null,
+      "prazo": "2026-12-04",
+      "prioridade": "media",
+      "progresso": 0,
+      "proxima_etapa": "Levantamento feito; agora corrigir os problemas e aplicar melhorias de lente, throughput e imagem noturna, alinhado com o Cosme. Começa 03/12 às 10h; entrega até o fim do dia 04/12.",
+      "status": "a_fazer",
+      "titulo": "Correções e melhorias pós-teste de intrusão",
+      "id": "correcoes-intrusao"
+    },
+    {
+      "atualizado_em": "2026-12-02T16:10:00.000Z",
+      "categoria": "Documentação",
+      "concluida_em": "2026-12-01",
+      "criado_em": "2026-12-02T14:40:00.000Z",
+      "etapas": [
+        {
+          "data": "2026-12-01",
+          "feita": true,
+          "texto": "Documentação elaborada e apresentada"
+        }
+      ],
+      "foco_em": null,
+      "inicio": "2026-11-19",
+      "para": null,
+      "prazo": "2026-11-28",
+      "prioridade": "alta",
+      "progresso": 100,
+      "proxima_etapa": "Elaborada e apresentada em 01/12/2026.",
+      "status": "concluida",
+      "titulo": "Documentação: padrão de firmware Hikvision",
+      "id": "doc-firmware"
+    },
+    {
+      "atualizado_em": "2026-12-02T16:10:30.000Z",
+      "categoria": "Documentação",
+      "concluida_em": "2026-12-01",
+      "criado_em": "2026-12-02T14:40:00.000Z",
+      "etapas": [
+        {
+          "data": "2026-12-01",
+          "feita": true,
+          "texto": "Documentação elaborada e apresentada"
+        }
+      ],
+      "foco_em": null,
+      "inicio": "2026-11-24",
+      "para": null,
+      "prazo": "2026-11-28",
+      "prioridade": "alta",
+      "progresso": 100,
+      "proxima_etapa": "Elaborada e apresentada na reunião de 01/12/2026.",
+      "status": "concluida",
+      "titulo": "Documentação: hardening dos equipamentos Hikvision",
+      "id": "doc-hardening"
+    },
+    {
+      "atualizado_em": "2026-12-02T16:11:00.000Z",
+      "categoria": "Documentação",
+      "concluida_em": "2026-12-01",
+      "criado_em": "2026-12-02T14:40:00.000Z",
+      "etapas": [
+        {
+          "data": "2026-12-01",
+          "feita": true,
+          "texto": "Documentação elaborada e apresentada"
+        }
+      ],
+      "foco_em": null,
+      "inicio": "2026-11-25",
+      "para": null,
+      "prazo": "2026-11-28",
+      "prioridade": "alta",
+      "progresso": 100,
+      "proxima_etapa": "Elaborada e apresentada na reunião de 01/12/2026.",
+      "status": "concluida",
+      "titulo": "Documentação: procedimento de instalação",
+      "id": "doc-instalacao"
+    },
+    {
+      "atualizado_em": "2026-12-02T16:19:00.000Z",
+      "categoria": "Documentação",
+      "concluida_em": null,
+      "criado_em": "2026-12-02T16:19:00.000Z",
+      "etapas": [
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Consolidar o feedback do time"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Fazer as alterações nas documentações"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Marcar a data da 2ª rodada"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Definir os pontos que ficaram em aberto"
+        }
+      ],
+      "foco_em": null,
+      "inicio": "2026-12-07",
+      "para": "Time",
+      "prazo": "2026-12-07",
+      "prioridade": "media",
+      "progresso": 0,
+      "proxima_etapa": "Consolidar o feedback sobre os padrões e boas práticas, fazer as alterações, marcar a 2ª rodada e definir os pontos em aberto.",
+      "status": "a_fazer",
+      "titulo": "Revisar o feedback do time sobre as documentações",
+      "id": "feedback-documentacoes"
+    },
+    {
+      "atualizado_em": "2026-12-02T16:12:00.000Z",
+      "categoria": "Inventário",
+      "concluida_em": "2026-12-01",
+      "criado_em": "2026-12-02T14:40:00.000Z",
+      "etapas": [
+        {
+          "data": "2026-12-01",
+          "feita": true,
+          "texto": "Inventário feito com o Fabrício e entregue com as 3 documentações"
+        }
+      ],
+      "foco_em": null,
+      "inicio": "2026-11-23",
+      "para": "Fabrício",
+      "prazo": null,
+      "prioridade": "media",
+      "progresso": 100,
+      "proxima_etapa": "Inventário feito com o Fabrício e entregue junto com as 3 documentações em 01/12/2026.",
+      "status": "concluida",
+      "titulo": "Verificar o inventário de dispositivos do Fabrício",
+      "id": "inventario-fabricio"
+    },
+    {
+      "atualizado_em": "2026-12-02T16:09:00.000Z",
+      "categoria": "Projeto",
+      "concluida_em": null,
+      "criado_em": "2026-12-02T16:05:00.000Z",
+      "etapas": [
+        {
+          "data": "2026-12-02",
+          "feita": true,
+          "texto": "Código compilado e pronto para subir"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Subir no servidor de produção temporário Pstor"
+        }
+      ],
+      "foco_em": "2026-12-02",
+      "inicio": "2026-12-02",
+      "para": null,
+      "prazo": "2026-12-02",
+      "prioridade": "media",
+      "progresso": 20,
+      "proxima_etapa": "Código compilado; próximo passo é subir no servidor de produção temporário Pstor. Termina até o fim do dia 02/12.",
+      "status": "em_andamento",
+      "titulo": "Subir o NVR virtualizado (FFmpeg)",
+      "id": "nvr-ffmpeg"
+    },
+    {
+      "atualizado_em": "2026-12-02T16:07:00.000Z",
+      "categoria": "Relatório",
+      "concluida_em": null,
+      "criado_em": "2026-12-02T16:06:00.000Z",
+      "etapas": [
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Reunir os dados de monitoramento dos últimos 30 dias"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Verificar se os problemas de uso do armazenamento foram resolvidos"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Entregar ao Renato até 04/12 às 18h"
+        }
+      ],
+      "foco_em": null,
+      "inicio": "2026-12-03",
+      "para": "Renato",
+      "prazo": "2026-12-04",
+      "prioridade": "media",
+      "progresso": 0,
+      "proxima_etapa": "Reunir 30 dias de monitoramento e verificar se o uso do armazenamento foi resolvido. Começa 03/12 às 10h; entrega 04/12 até 18h.",
+      "status": "a_fazer",
+      "titulo": "Consolidar dados de monitoramento do Pstor",
+      "id": "pstore-consolidacao"
+    },
+    {
+      "atualizado_em": "2026-12-02T16:13:30.000Z",
+      "categoria": "Relatório",
+      "concluida_em": null,
+      "criado_em": "2026-12-02T14:40:00.000Z",
+      "etapas": [
+        {
+          "data": null,
+          "feita": true,
+          "texto": "Função configurada no HikCentral"
+        },
+        {
+          "data": null,
+          "feita": true,
+          "texto": "Relatório testado e gerado corretamente"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Resolver o envio automático por e-mail (servidor na rede interna sem acesso ao SMTP do Office 365)"
+        }
+      ],
+      "foco_em": null,
+      "inicio": "2026-11-18",
+      "para": "Bruna e equipe de sustentação",
+      "prazo": null,
+      "prioridade": "media",
+      "progresso": 50,
+      "proxima_etapa": "Função configurada no HikCentral e relatório testado. Falta o envio automático por e-mail: o servidor está na rede interna sem acesso ao SMTP do Office 365; buscando alternativa.",
+      "status": "em_andamento",
+      "titulo": "Relatório automatizado do HikCentral (gravações)",
+      "id": "relatorio-hikcentral"
+    }
+  ]
+}

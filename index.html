@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel do André</title>
+<meta name="description" content="Atividades em andamento, prazos e progresso do André.">
+<style>
+:root {
+  --bg: #faf9f7; --panel: #ffffff; --fg: #1f1e1c; --muted: #6b6862; --line: #e4e1db;
+  --ok: #2f7d4f; --warn: #a86400; --bad: #b3261e; --accent: #3b6fd8; --track: #ecebe7;
+  --radius: 10px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1b1a19; --panel: #252422; --fg: #eeece8; --muted: #a7a39b; --line: #3a3835; --ok: #6cc28f; --warn: #e3a54a; --bad: #f08a80; --accent: #7aa2f0; --track: #34322f; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.45; }
+main { max-width: 1200px; margin: 0 auto; padding: 24px 16px 48px; display: flex; flex-direction: column; gap: 28px; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 2rem; margin: 0; }
+h2 { font-size: 1.15rem; margin: 0 0 12px; font-weight: 600; }
+h3 { font-size: 1rem; margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+p { margin: 0; }
+.muted { color: var(--muted); font-size: .85rem; }
+.lede b { font-variant-numeric: tabular-nums; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.tile { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+.tile .v { font-family: Georgia, serif; font-size: 1.9rem; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.tile .v.alert { color: var(--bad); }
+.tile .l { font-size: .8rem; color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.card.late { border-left: 3px solid var(--bad); }
+.card.soon { border-left: 3px solid var(--warn); }
+.row { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: .8rem; color: var(--muted); }
+.chip { font-size: .78rem; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.chip.on { color: var(--fg); border-color: var(--fg); }
+.chip.ok { color: var(--ok); border-color: currentColor; }
+.chip.warn { color: var(--warn); border-color: currentColor; }
+.chip.bad { color: var(--bad); border-color: currentColor; }
+.bar { height: 6px; border-radius: 3px; background: var(--track); overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--accent); }
+.bar i.bad { background: var(--bad); }
+.sit { font-size: .85rem; overflow-wrap: anywhere; }
+details.hist { border-top: 1px solid var(--line); padding-top: 8px; font-size: .85rem; }
+details.hist summary { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; list-style: none; border: 1px solid var(--fg); border-radius: 999px; padding: 3px 12px; font-weight: 600; user-select: none; }
+details.hist summary::-webkit-details-marker { display: none; }
+details.hist summary::before { content: '▸'; }
+details.hist[open] summary::before { content: '▾'; }
+details.hist summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.grp { margin-top: 8px; color: var(--muted); font-size: .8rem; }
+ol.steps { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+ol.steps li { display: grid; grid-template-columns: 16px 1fr; gap: 4px; overflow-wrap: anywhere; }
+ol.steps li.done { color: var(--muted); }
+ol.steps li.done .mk { color: var(--ok); }
+.empty { color: var(--muted); font-size: .9rem; }
+.tl { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+.tl-row { display: grid; grid-template-columns: minmax(120px, 34%) 1fr; gap: 10px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .85rem; }
+.tl-row:last-child { border-bottom: 0; }
+.tl-name { overflow-wrap: anywhere; }
+.tl-track { position: relative; height: 14px; background: var(--track); border-radius: 4px; }
+.tl-span { position: absolute; top: 0; bottom: 0; border-radius: 4px; background: color-mix(in srgb, var(--accent) 35%, transparent); overflow: hidden; }
+.tl-span.bad { background: color-mix(in srgb, var(--bad) 35%, transparent); }
+.tl-span i { display: block; height: 100%; background: var(--accent); }
+.tl-span.bad i { background: var(--bad); }
+.tl-today { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--fg); opacity: .6; }
+.tl-axis { display: grid; grid-template-columns: minmax(120px, 34%) 1fr; gap: 10px; font-size: .75rem; color: var(--muted); margin-bottom: 4px; }
+.tl-axis div:last-child { display: flex; justify-content: space-between; }
+footer { color: var(--muted); font-size: .8rem; }
+@media (max-width: 560px) { .tl-row, .tl-axis { grid-template-columns: 1fr; } .tl-axis div:first-child { display: none; } h1 { font-size: 1.6rem; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>O que o André está tocando</h1>
+    <p class="lede" id="lede">Carregando…</p>
+    <p class="muted" id="atualizado"></p>
+  </header>
+
+  <section class="tiles" aria-label="Indicadores">
+    <div class="tile"><div class="l">Em andamento</div><div class="v" id="k-and">—</div></div>
+    <div class="tile"><div class="l">Prazo nos próximos 7 dias</div><div class="v" id="k-7d">—</div></div>
+    <div class="tile"><div class="l">Atrasadas</div><div class="v" id="k-atr">—</div></div>
+    <div class="tile"><div class="l">Progresso médio das abertas</div><div class="v" id="k-prog">—</div></div>
+    <div class="tile"><div class="l">Concluídas nos últimos 30 dias</div><div class="v" id="k-conc">—</div></div>
+    <div class="tile"><div class="l">Entregues no prazo (30 dias)</div><div class="v" id="k-prazo">—</div></div>
+  </section>
+
+  <section><h2>Em foco hoje</h2><div class="grid" id="hoje"></div></section>
+  <section><h2>Atividades abertas, por prazo</h2><div class="grid" id="abertas"></div></section>
+  <section><h2>Linha do tempo dos prazos</h2><div class="tl" id="timeline"></div></section>
+  <section><h2>Concluídas</h2><div class="grid" id="concluidas"></div></section>
+
+  <footer>Os dados vêm do arquivo atividades.json deste repositório e são atualizados a cada mudança.</footer>
+</main>
+
+<script>
+(function () {
+  const ABERTOS = ['a_fazer', 'em_andamento', 'aguardando'];
+  const STATUS = { a_fazer: 'A fazer', em_andamento: 'Em andamento', aguardando: 'Aguardando terceiros', concluida: 'Concluída', cancelada: 'Cancelada' };
+  const PRIO = { alta: 0, media: 1, baixa: 2 };
+  const pad = (n) => String(n).padStart(2, '0');
+  const ymd = (d) => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  const hoje = ymd(new Date());
+  const addDias = (s, n) => { const d = new Date(s + 'T12:00:00'); d.setDate(d.getDate() + n); return ymd(d); };
+  const dias = (a, b) => Math.round((new Date(b + 'T12:00:00') - new Date(a + 'T12:00:00')) / 864e5);
+  const ehData = (s) => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s);
+  const fData = (s) => ehData(s) ? s.slice(8, 10) + '/' + s.slice(5, 7) + '/' + s.slice(0, 4) : '—';
+  const fCurta = (s) => ehData(s) ? s.slice(8, 10) + '/' + s.slice(5, 7) : '—';
+  const prog = (r) => { const n = Number(r.progresso); return Number.isFinite(n) ? Math.max(0, Math.min(100, n)) : 0; };
+  const aberta = (r) => ABERTOS.includes(r.status);
+  const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  const $ = (id) => document.getElementById(id);
+
+  function situacao(r) {
+    if (!aberta(r) || !ehData(r.prazo)) return null;
+    const d = dias(hoje, r.prazo);
+    if (d < 0) return { cls: 'bad', card: 'late', txt: 'Atrasada há ' + (-d) + (d === -1 ? ' dia' : ' dias') };
+    if (d === 0) return { cls: 'warn', card: 'soon', txt: 'Vence hoje' };
+    if (d <= 7) return { cls: 'warn', card: 'soon', txt: 'Faltam ' + d + (d === 1 ? ' dia' : ' dias') };
+    return { cls: 'ok', card: '', txt: 'Faltam ' + d + ' dias' };
+  }
+  function ordenar(rows) {
+    return rows.slice().sort((a, b) => {
+      const pa = ehData(a.prazo) ? a.prazo : '9999', pb = ehData(b.prazo) ? b.prazo : '9999';
+      if (pa !== pb) return pa < pb ? -1 : 1;
+      return (PRIO[a.prioridade] ?? 1) - (PRIO[b.prioridade] ?? 1);
+    });
+  }
+  function etapas(r) {
+    let e = r.etapas;
+    if (typeof e === 'string') { try { e = JSON.parse(e); } catch (err) { e = []; } }
+    return Array.isArray(e) ? e.filter((x) => x && x.texto) : [];
+  }
+
+  function cartao(r) {
+    const s = situacao(r);
+    const box = el('article', 'card' + (s && s.card ? ' ' + s.card : ''));
+    box.append(el('h3', null, r.titulo || '(sem título)'));
+    const meta = el('div', 'row');
+    meta.append(el('span', 'chip' + (r.status === 'em_andamento' ? ' on' : r.status === 'concluida' ? ' ok' : ''), STATUS[r.status] || r.status || '—'));
+    if (s) meta.append(el('span', 'chip ' + s.cls, s.txt));
+    if (r.prioridade === 'alta' && aberta(r)) meta.append(el('span', 'chip bad', 'Prioridade alta'));
+    if (r.categoria) meta.append(el('span', null, r.categoria));
+    box.append(meta);
+    const p = prog(r);
+    const bar = el('div', 'bar'); bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', 'Progresso ' + p + '%');
+    const fill = el('i', s && s.cls === 'bad' ? 'bad' : ''); fill.style.width = p + '%'; bar.append(fill); box.append(bar);
+    const linha = el('div', 'row');
+    linha.append(el('span', null, p + '% concluído'));
+    linha.append(el('span', null, r.status === 'concluida' ? 'Concluída em ' + fData(r.concluida_em) : 'Prazo: ' + (ehData(r.prazo) ? fData(r.prazo) : 'sem prazo')));
+    if (r.para) linha.append(el('span', null, 'Para: ' + r.para));
+    box.append(linha);
+    if (r.proxima_etapa) box.append(el('p', 'sit', (r.status === 'concluida' ? 'Resumo: ' : 'Situação: ') + r.proxima_etapa));
+    const et = etapas(r);
+    if (et.length) {
+      const feitas = et.filter((e) => e.feita), falta = et.filter((e) => !e.feita);
+      const det = el('details', 'hist');
+      det.append(el('summary', null, 'Histórico (' + feitas.length + (feitas.length === 1 ? ' feita' : ' feitas') + ', ' + falta.length + ' a fazer)'));
+      const grupo = (titulo, lista, done) => {
+        if (!lista.length) return;
+        det.append(el('div', 'grp', titulo));
+        const ol = el('ol', 'steps');
+        lista.forEach((e) => {
+          const li = el('li', done ? 'done' : '');
+          li.append(el('span', 'mk', done ? '✓' : '○'));
+          li.append(el('span', null, (ehData(e.data) ? fCurta(e.data) + ' · ' : '') + e.texto));
+          ol.append(li);
+        });
+        det.append(ol);
+      };
+      grupo('O que foi feito', feitas, true);
+      grupo('O que falta', falta, false);
+      box.append(det);
+    }
+    return box;
+  }
+  function lista(id, rows, vazio) {
+    const box = $(id);
+    box.replaceChildren(...(rows.length ? rows.map(cartao) : [el('p', 'empty', vazio)]));
+  }
+
+  function timeline(rows) {
+    const box = $('timeline');
+    rows = ordenar(rows.filter((r) => aberta(r) && ehData(r.prazo)));
+    if (!rows.length) { box.replaceChildren(el('p', 'empty', 'Nenhuma atividade aberta com prazo definido.')); return; }
+    const ini = (r) => ehData(r.inicio) && r.inicio <= r.prazo ? r.inicio : r.prazo;
+    let a = rows.map(ini).sort()[0], b = rows.map((r) => r.prazo).sort().slice(-1)[0];
+    if (hoje < a) a = hoje; if (hoje > b) b = hoje;
+    const total = dias(a, b) + 1;
+    const pos = (s) => 100 * dias(a, s) / total;
+    const axis = el('div', 'tl-axis'); axis.append(el('div')); const ax = el('div'); ax.append(el('span', null, fCurta(a)), el('span', null, fCurta(b))); axis.append(ax);
+    const nodes = [axis];
+    rows.forEach((r) => {
+      const row = el('div', 'tl-row');
+      row.append(el('div', 'tl-name', r.titulo));
+      const track = el('div', 'tl-track');
+      const late = r.prazo < hoje;
+      const span = el('div', 'tl-span' + (late ? ' bad' : ''));
+      span.style.left = pos(ini(r)) + '%';
+      span.style.width = Math.max(1.5, pos(addDias(r.prazo, 1)) - pos(ini(r))) + '%';
+      span.title = fCurta(ini(r)) + ' a ' + fCurta(r.prazo) + ' · ' + prog(r) + '%';
+      const f = el('i'); f.style.width = prog(r) + '%'; span.append(f);
+      const t = el('div', 'tl-today'); t.style.left = (pos(hoje) + 50 / total) + '%'; t.title = 'Hoje';
+      track.append(span, t); row.append(track); nodes.push(row);
+    });
+    const sem = ordenar(rows).length;
+    box.replaceChildren(...nodes, el('p', 'muted', 'A barra vai do início ao prazo; a parte cheia é o progresso; a linha vertical é hoje.'));
+  }
+
+  function render(dados) {
+    const rows = (dados.atividades || []).filter((r) => r.status !== 'cancelada');
+    const abertas = rows.filter(aberta);
+    const em7 = addDias(hoje, 7), ha30 = addDias(hoje, -30);
+    const and = rows.filter((r) => r.status === 'em_andamento').length;
+    const v7 = abertas.filter((r) => ehData(r.prazo) && r.prazo >= hoje && r.prazo <= em7).length;
+    const atr = abertas.filter((r) => ehData(r.prazo) && r.prazo < hoje).length;
+    const progs = abertas.map((r) => Number(r.progresso)).filter(Number.isFinite);
+    const conc = rows.filter((r) => r.status === 'concluida' && ehData(String(r.concluida_em || '').slice(0, 10)) && r.concluida_em.slice(0, 10) >= ha30);
+    const cp = conc.filter((r) => ehData(r.prazo));
+    const noPrazo = cp.filter((r) => r.concluida_em.slice(0, 10) <= r.prazo).length;
+    $('k-and').textContent = and;
+    $('k-7d').textContent = v7;
+    $('k-atr').textContent = atr; $('k-atr').classList.toggle('alert', atr > 0);
+    $('k-prog').textContent = progs.length ? Math.round(progs.reduce((x, y) => x + y, 0) / progs.length) + '%' : '—';
+    $('k-conc').textContent = conc.length;
+    $('k-prazo').textContent = cp.length ? Math.round(100 * noPrazo / cp.length) + '%' : '—';
+    $('lede').textContent = 'Neste momento: ' + and + ' em andamento, ' + v7 + ' com prazo nos próximos 7 dias e ' + atr + (atr === 1 ? ' atrasada.' : ' atrasadas.');
+    const up = new Date(dados.atualizado_em);
+    $('atualizado').textContent = isNaN(up) ? '' : 'Última atualização: ' + up.toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+    lista('hoje', ordenar(abertas.filter((r) => r.foco_em === hoje)), 'Nada marcado como foco hoje. Veja abaixo tudo o que está aberto.');
+    lista('abertas', ordenar(abertas), 'Nenhuma atividade aberta no momento.');
+    timeline(rows);
+    lista('concluidas', rows.filter((r) => r.status === 'concluida').sort((x, y) => String(y.concluida_em).localeCompare(String(x.concluida_em))), 'Nenhuma atividade concluída ainda.');
+  }
+
+  fetch('atividades.json?t=' + Date.now(), { cache: 'no-store' })
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(render)
+    .catch(() => { $('lede').textContent = 'Não foi possível carregar as atividades agora. Tente recarregar a página.'; });
+})();
+</script>
+</body>
+</html>
