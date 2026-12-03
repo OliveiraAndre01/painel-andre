@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T19:19:30.000Z",
+  "atualizado_em": "2026-12-03T19:23:30.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -379,6 +379,34 @@
       "status": "em_andamento",
       "titulo": "Relatório automatizado do HikCentral (gravações)",
       "id": "relatorio-hikcentral"
+    },
+    {
+      "id": "cameras-ferramentaria",
+      "titulo": "Verificar câmeras da ferramentaria e atualizar o inventário",
+      "categoria": "Inventário",
+      "status": "a_fazer",
+      "prioridade": "media",
+      "progresso": 0,
+      "inicio": "2026-12-07",
+      "prazo": null,
+      "para": null,
+      "foco_em": null,
+      "proxima_etapa": "Verificar as câmeras da ferramentaria e atualizar o inventário. Começa segunda 07/12.",
+      "etapas": [
+        {
+          "texto": "Verificar as câmeras da ferramentaria",
+          "feita": false,
+          "data": null
+        },
+        {
+          "texto": "Atualizar o inventário",
+          "feita": false,
+          "data": null
+        }
+      ],
+      "criado_em": "2026-12-03T19:23:30.000Z",
+      "atualizado_em": "2026-12-03T19:23:30.000Z",
+      "concluida_em": null
     }
   ]
 }
