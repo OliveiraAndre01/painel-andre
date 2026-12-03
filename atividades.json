@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T19:26:50.000Z",
+  "atualizado_em": "2026-12-03T19:29:10.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -48,7 +48,7 @@
       "id": "bom-central"
     },
     {
-      "atualizado_em": "2026-12-02T18:34:00.000Z",
+      "atualizado_em": "2026-12-03T19:29:10.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T14:57:00.000Z",
@@ -79,7 +79,7 @@
           "texto": "Marcar a data para verificar os resultados"
         }
       ],
-      "foco_em": null,
+      "foco_em": "2026-12-03",
       "inicio": "2026-12-02",
       "para": "Time da ALDAK",
       "prazo": "2026-12-04",
@@ -287,7 +287,7 @@
       "id": "metodologia-integridade-gravacoes"
     },
     {
-      "atualizado_em": "2026-12-03T19:26:50.000Z",
+      "atualizado_em": "2026-12-03T19:29:10.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:05:00.000Z",
@@ -308,7 +308,7 @@
           "data": null
         }
       ],
-      "foco_em": null,
+      "foco_em": "2026-12-03",
       "inicio": "2026-12-02",
       "para": null,
       "prazo": "2026-12-04",
