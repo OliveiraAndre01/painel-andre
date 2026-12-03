@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T19:24:00.000Z",
+  "atualizado_em": "2026-12-03T19:25:40.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -287,29 +287,34 @@
       "id": "metodologia-integridade-gravacoes"
     },
     {
-      "atualizado_em": "2026-12-02T16:09:00.000Z",
+      "atualizado_em": "2026-12-03T19:25:40.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:05:00.000Z",
       "etapas": [
         {
-          "data": "2026-12-02",
+          "texto": "Código compilado e pronto para subir",
           "feita": true,
-          "texto": "Código compilado e pronto para subir"
+          "data": "2026-12-02"
         },
         {
-          "data": null,
+          "texto": "Subir no servidor de produção temporário Pstor",
+          "feita": true,
+          "data": "2026-12-03"
+        },
+        {
+          "texto": "Acompanhar se a produção está ok",
           "feita": false,
-          "texto": "Subir no servidor de produção temporário Pstor"
+          "data": null
         }
       ],
-      "foco_em": "2026-12-02",
+      "foco_em": null,
       "inicio": "2026-12-02",
       "para": null,
       "prazo": "2026-12-02",
       "prioridade": "media",
-      "progresso": 20,
-      "proxima_etapa": "Código compilado; próximo passo é subir no servidor de produção temporário Pstor. Termina até o fim do dia 02/12.",
+      "progresso": 80,
+      "proxima_etapa": "NVR no ar no servidor de produção temporário Pstor. Agora: acompanhar se a produção está ok.",
       "status": "em_andamento",
       "titulo": "Subir o NVR virtualizado (FFmpeg)",
       "id": "nvr-ffmpeg"
