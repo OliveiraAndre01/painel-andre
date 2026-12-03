@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T19:25:40.000Z",
+  "atualizado_em": "2026-12-03T19:26:50.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -287,7 +287,7 @@
       "id": "metodologia-integridade-gravacoes"
     },
     {
-      "atualizado_em": "2026-12-03T19:25:40.000Z",
+      "atualizado_em": "2026-12-03T19:26:50.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:05:00.000Z",
@@ -311,10 +311,10 @@
       "foco_em": null,
       "inicio": "2026-12-02",
       "para": null,
-      "prazo": "2026-12-02",
+      "prazo": "2026-12-04",
       "prioridade": "media",
       "progresso": 80,
-      "proxima_etapa": "NVR no ar no servidor de produção temporário Pstor. Agora: acompanhar se a produção está ok.",
+      "proxima_etapa": "NVR no ar no servidor de produção temporário Pstor. Agora: acompanhar se a produção está ok, até 04/12.",
       "status": "em_andamento",
       "titulo": "Subir o NVR virtualizado (FFmpeg)",
       "id": "nvr-ffmpeg"
