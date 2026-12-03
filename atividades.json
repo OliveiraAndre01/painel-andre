@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T18:34:00.000Z",
+  "atualizado_em": "2026-12-03T19:18:30.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -262,6 +262,29 @@
       "status": "concluida",
       "titulo": "Verificar o inventário de dispositivos do Fabrício",
       "id": "inventario-fabricio"
+    },
+    {
+      "atualizado_em": "2026-12-03T19:18:30.000Z",
+      "categoria": "Projeto",
+      "concluida_em": null,
+      "criado_em": "2026-12-03T19:18:30.000Z",
+      "etapas": [
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Criar a metodologia de revisão com Rodrigo e Leandro"
+        }
+      ],
+      "foco_em": null,
+      "inicio": "2026-12-04",
+      "para": "Time de sustentação (Rodrigo e Leandro)",
+      "prazo": null,
+      "prioridade": "media",
+      "progresso": 0,
+      "proxima_etapa": "Criar com a sustentação a metodologia para revisar a integridade das gravações no Pstor e nos gravadores. Começa 04/12 às 14h.",
+      "status": "a_fazer",
+      "titulo": "Metodologia de revisão da integridade das gravações (Pstor e gravadores)",
+      "id": "metodologia-integridade-gravacoes"
     },
     {
       "atualizado_em": "2026-12-02T16:09:00.000Z",
