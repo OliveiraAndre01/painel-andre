@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T19:29:10.000Z",
+  "atualizado_em": "2026-12-03T19:29:50.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -353,7 +353,7 @@
       "id": "pstore-consolidacao"
     },
     {
-      "atualizado_em": "2026-12-02T16:13:30.000Z",
+      "atualizado_em": "2026-12-03T19:29:50.000Z",
       "categoria": "Relatório",
       "concluida_em": null,
       "criado_em": "2026-12-02T14:40:00.000Z",
@@ -374,7 +374,7 @@
           "texto": "Resolver o envio automático por e-mail (servidor na rede interna sem acesso ao SMTP do Office 365)"
         }
       ],
-      "foco_em": null,
+      "foco_em": "2026-12-04",
       "inicio": "2026-11-18",
       "para": "Bruna e equipe de sustentação",
       "prazo": null,
