@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T12:02:50.000Z",
+  "atualizado_em": "2026-12-04T12:03:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -477,7 +477,7 @@
       "categoria": "Projeto",
       "status": "aguardando",
       "prioridade": "alta",
-      "progresso": 0,
+      "progresso": 20,
       "inicio": "2026-12-04",
       "prazo": "2026-12-04",
       "para": "Augusto",
@@ -501,7 +501,7 @@
         }
       ],
       "criado_em": "2026-12-04T10:23:00.000Z",
-      "atualizado_em": "2026-12-04T12:01:50.000Z",
+      "atualizado_em": "2026-12-04T12:03:00.000Z",
       "concluida_em": null,
       "setor": "Projeto"
     },
@@ -511,7 +511,7 @@
       "categoria": "Projeto",
       "status": "aguardando",
       "prioridade": "alta",
-      "progresso": 0,
+      "progresso": 20,
       "inicio": "2026-12-04",
       "prazo": "2026-12-04",
       "para": "Alex",
@@ -535,7 +535,7 @@
         }
       ],
       "criado_em": "2026-12-04T10:24:00.000Z",
-      "atualizado_em": "2026-12-04T12:02:50.000Z",
+      "atualizado_em": "2026-12-04T12:03:00.000Z",
       "concluida_em": null,
       "setor": "Projeto"
     },
