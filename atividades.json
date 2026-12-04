@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T10:26:00.000Z",
+  "atualizado_em": "2026-12-04T10:28:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -22,7 +22,8 @@
       "proxima_etapa": "Levantamento da central, sensores e acessórios, só com equipamentos em linha de produção (nada descontinuado).",
       "status": "concluida",
       "titulo": "B.O.M. de sistema de alarme completo para o time de projeto",
-      "id": "bom-alarme-alex"
+      "id": "bom-alarme-alex",
+      "setor": "Projeto"
     },
     {
       "atualizado_em": "2026-12-02T16:11:30.000Z",
@@ -45,10 +46,11 @@
       "proxima_etapa": "Entregue no mesmo dia em que foi solicitado.",
       "status": "concluida",
       "titulo": "B.O.M. da central de alarme alternativa (Hikvision e Intelbras)",
-      "id": "bom-central"
+      "id": "bom-central",
+      "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-03T19:29:10.000Z",
+      "atualizado_em": "2026-12-04T10:28:00.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T14:57:00.000Z",
@@ -64,31 +66,37 @@
           "texto": "Configurações do dispositivo verificadas; captura de dados iniciada por volta de 12h (etapa 1)"
         },
         {
-          "data": null,
-          "feita": false,
+          "data": "2026-12-03",
+          "feita": true,
           "texto": "Consolidar perda de pacotes, perda de frames e delay de 02/12 (~12h) a 03/12 (~15h)"
         },
         {
-          "data": null,
-          "feita": false,
+          "data": "2026-12-03",
+          "feita": true,
           "texto": "Aplicar a nova configuração de 898 kbps"
         },
         {
           "data": null,
           "feita": false,
-          "texto": "Marcar a data para verificar os resultados"
+          "texto": "04/12 às 15h: acompanhar os resultados das últimas 24 horas e extrair as informações"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Mudar para a última configuração de testes"
         }
       ],
-      "foco_em": "2026-12-03",
+      "foco_em": "2026-12-04",
       "inicio": "2026-12-02",
       "para": "Time da ALDAK",
       "prazo": "2026-12-04",
       "prioridade": "media",
-      "progresso": 50,
-      "proxima_etapa": "Etapa 1 (captura) concluída. Agora: consolidar perda de pacotes, frames e delay de 02/12 a 03/12, aplicar 898 kbps e marcar a verificação dos resultados.",
+      "progresso": 70,
+      "proxima_etapa": "Hoje 04/12 às 15h: acompanhar os resultados das últimas 24 horas, extrair as informações e mudar para a última configuração de testes.",
       "status": "em_andamento",
       "titulo": "Câmera de testes em rede LTE (com a ALDAK)",
-      "id": "camera-lte-udac"
+      "id": "camera-lte-udac",
+      "setor": "Projeto"
     },
     {
       "atualizado_em": "2026-12-02T16:17:00.000Z",
@@ -131,7 +139,8 @@
       "proxima_etapa": "Levantamento feito; agora corrigir os problemas e aplicar melhorias de lente, throughput e imagem noturna, alinhado com o Cosme. Começa 03/12 às 10h; entrega até o fim do dia 04/12.",
       "status": "a_fazer",
       "titulo": "Correções e melhorias pós-teste de intrusão",
-      "id": "correcoes-intrusao"
+      "id": "correcoes-intrusao",
+      "setor": "Projeto"
     },
     {
       "atualizado_em": "2026-12-02T16:10:00.000Z",
@@ -154,7 +163,8 @@
       "proxima_etapa": "Elaborada e apresentada em 01/12/2026.",
       "status": "concluida",
       "titulo": "Documentação: padrão de firmware Hikvision",
-      "id": "doc-firmware"
+      "id": "doc-firmware",
+      "setor": "Projeto"
     },
     {
       "atualizado_em": "2026-12-02T16:10:30.000Z",
@@ -177,7 +187,8 @@
       "proxima_etapa": "Elaborada e apresentada na reunião de 01/12/2026.",
       "status": "concluida",
       "titulo": "Documentação: hardening dos equipamentos Hikvision",
-      "id": "doc-hardening"
+      "id": "doc-hardening",
+      "setor": "Projeto"
     },
     {
       "atualizado_em": "2026-12-02T16:11:00.000Z",
@@ -200,7 +211,8 @@
       "proxima_etapa": "Elaborada e apresentada na reunião de 01/12/2026.",
       "status": "concluida",
       "titulo": "Documentação: procedimento de instalação",
-      "id": "doc-instalacao"
+      "id": "doc-instalacao",
+      "setor": "Projeto"
     },
     {
       "atualizado_em": "2026-12-02T16:19:00.000Z",
@@ -238,7 +250,8 @@
       "proxima_etapa": "Consolidar o feedback sobre os padrões e boas práticas, fazer as alterações, marcar a 2ª rodada e definir os pontos em aberto.",
       "status": "a_fazer",
       "titulo": "Revisar o feedback do time sobre as documentações",
-      "id": "feedback-documentacoes"
+      "id": "feedback-documentacoes",
+      "setor": "Projeto"
     },
     {
       "atualizado_em": "2026-12-02T16:12:00.000Z",
@@ -261,7 +274,8 @@
       "proxima_etapa": "Inventário feito com o Fabrício e entregue junto com as 3 documentações em 01/12/2026.",
       "status": "concluida",
       "titulo": "Verificar o inventário de dispositivos do Fabrício",
-      "id": "inventario-fabricio"
+      "id": "inventario-fabricio",
+      "setor": "Sustentação"
     },
     {
       "atualizado_em": "2026-12-03T19:19:30.000Z",
@@ -284,10 +298,11 @@
       "proxima_etapa": "Criar com a sustentação a metodologia para revisar a integridade das gravações no Pstor e nos gravadores. Começa 04/12 às 14h; entrega terça 08/12.",
       "status": "a_fazer",
       "titulo": "Metodologia de revisão da integridade das gravações (Pstor e gravadores)",
-      "id": "metodologia-integridade-gravacoes"
+      "id": "metodologia-integridade-gravacoes",
+      "setor": "Sustentação"
     },
     {
-      "atualizado_em": "2026-12-03T19:29:10.000Z",
+      "atualizado_em": "2026-12-04T10:27:00.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:05:00.000Z",
@@ -304,6 +319,11 @@
         },
         {
           "texto": "Acompanhar se a produção está ok",
+          "feita": true,
+          "data": "2026-12-04"
+        },
+        {
+          "texto": "Disponibilizar o diretório para o pessoal que vai montar o timelapse (segunda 07/12)",
           "feita": false,
           "data": null
         }
@@ -311,13 +331,14 @@
       "foco_em": "2026-12-03",
       "inicio": "2026-12-02",
       "para": null,
-      "prazo": "2026-12-04",
+      "prazo": "2026-12-07",
       "prioridade": "media",
-      "progresso": 80,
-      "proxima_etapa": "NVR no ar no servidor de produção temporário Pstor. Agora: acompanhar se a produção está ok, até 04/12.",
+      "progresso": 90,
+      "proxima_etapa": "NVR no ar e acompanhamento da produção feito. Próxima etapa na segunda 07/12: disponibilizar o diretório para o pessoal responsável por montar o timelapse.",
       "status": "em_andamento",
       "titulo": "Subir o NVR virtualizado (FFmpeg)",
-      "id": "nvr-ffmpeg"
+      "id": "nvr-ffmpeg",
+      "setor": "Projeto"
     },
     {
       "atualizado_em": "2026-12-02T16:07:00.000Z",
@@ -350,7 +371,8 @@
       "proxima_etapa": "Reunir 30 dias de monitoramento e verificar se o uso do armazenamento foi resolvido. Começa 03/12 às 10h; entrega 04/12 até 18h.",
       "status": "a_fazer",
       "titulo": "Consolidar dados de monitoramento do Pstor",
-      "id": "pstore-consolidacao"
+      "id": "pstore-consolidacao",
+      "setor": "Sustentação"
     },
     {
       "atualizado_em": "2026-12-03T19:29:50.000Z",
@@ -383,7 +405,8 @@
       "proxima_etapa": "Função configurada no HikCentral e relatório testado. Falta o envio automático por e-mail: o servidor está na rede interna sem acesso ao SMTP do Office 365; buscando alternativa.",
       "status": "em_andamento",
       "titulo": "Relatório automatizado do HikCentral (gravações)",
-      "id": "relatorio-hikcentral"
+      "id": "relatorio-hikcentral",
+      "setor": "Sustentação"
     },
     {
       "id": "cameras-ferramentaria",
@@ -411,7 +434,8 @@
       ],
       "criado_em": "2026-12-03T19:23:30.000Z",
       "atualizado_em": "2026-12-03T19:24:00.000Z",
-      "concluida_em": null
+      "concluida_em": null,
+      "setor": "Sustentação"
     },
     {
       "id": "treinamento-gmud",
@@ -439,7 +463,8 @@
       ],
       "criado_em": "2026-12-03T19:35:20.000Z",
       "atualizado_em": "2026-12-04T10:26:00.000Z",
-      "concluida_em": null
+      "concluida_em": null,
+      "setor": "Sustentação"
     },
     {
       "id": "cameras-augusto-hikcentral",
@@ -462,7 +487,8 @@
       ],
       "criado_em": "2026-12-04T10:23:00.000Z",
       "atualizado_em": "2026-12-04T10:23:00.000Z",
-      "concluida_em": null
+      "concluida_em": null,
+      "setor": "Sustentação"
     },
     {
       "id": "cameras-caldeiraria-nomes",
@@ -485,7 +511,8 @@
       ],
       "criado_em": "2026-12-04T10:24:00.000Z",
       "atualizado_em": "2026-12-04T10:24:00.000Z",
-      "concluida_em": null
+      "concluida_em": null,
+      "setor": "Projeto"
     }
   ]
 }

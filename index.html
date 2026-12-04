@@ -90,6 +90,12 @@ ol.steps li.done .mk { color: var(--ok); }
 .tl-axis div:last-child { display: flex; justify-content: space-between; }
 footer { color: var(--muted); font-size: .8rem; }
 @media (max-width: 560px) { .tl-row, .tl-axis { grid-template-columns: 1fr; } .tl-axis div:first-child { display: none; } h1 { font-size: 1.6rem; } }
+  .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; align-items: start; }
+  .col { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+  .col > h3, .setor > h3 { margin: 0; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; opacity: .7; }
+  .col .grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+  .setor { display: flex; flex-direction: column; gap: 10px; }
+  .setor .tiles { grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
 </style>
 </head>
 <body>
@@ -111,8 +117,30 @@ footer { color: var(--muted); font-size: .8rem; }
     <div class="tile"><div class="l">Entregues no prazo (30 dias)</div><div class="v" id="k-prazo">—</div></div>
   </section>
 
-  <section><h2>Em foco hoje</h2><div class="grid" id="hoje"></div></section>
-  <section><h2>Atividades abertas, por prazo</h2><div class="grid" id="abertas"></div></section>
+  <section><h2>Demandas por setor</h2>
+    <div class="split">
+      <div class="setor"><h3>Projeto</h3><div class="tiles">
+        <div class="tile"><div class="l">Abertas</div><div class="v" id="p-abertas">—</div></div>
+        <div class="tile"><div class="l">Vencem hoje</div><div class="v" id="p-hoje">—</div></div>
+        <div class="tile"><div class="l">Atrasadas</div><div class="v" id="p-atr">—</div></div>
+        <div class="tile"><div class="l">Em foco hoje</div><div class="v" id="p-foco">—</div></div>
+      </div></div>
+      <div class="setor"><h3>Sustentação</h3><div class="tiles">
+        <div class="tile"><div class="l">Abertas</div><div class="v" id="s-abertas">—</div></div>
+        <div class="tile"><div class="l">Vencem hoje</div><div class="v" id="s-hoje">—</div></div>
+        <div class="tile"><div class="l">Atrasadas</div><div class="v" id="s-atr">—</div></div>
+        <div class="tile"><div class="l">Em foco hoje</div><div class="v" id="s-foco">—</div></div>
+      </div></div>
+    </div>
+  </section>
+  <section><h2>Em foco hoje</h2><div class="split">
+    <div class="col"><h3>Projeto</h3><div class="grid" id="hoje-p"></div></div>
+    <div class="col"><h3>Sustentação</h3><div class="grid" id="hoje-s"></div></div>
+  </div></section>
+  <section><h2>Atividades abertas, por prazo</h2><div class="split">
+    <div class="col"><h3>Projeto</h3><div class="grid" id="abertas-p"></div></div>
+    <div class="col"><h3>Sustentação</h3><div class="grid" id="abertas-s"></div></div>
+  </div></section>
   <section><h2>Linha do tempo dos prazos</h2><div class="tl" id="timeline"></div></section>
   <section><h2>Concluídas</h2><div class="grid" id="concluidas"></div></section>
 
@@ -166,6 +194,7 @@ footer { color: var(--muted); font-size: .8rem; }
     meta.append(el('span', 'chip' + (r.status === 'em_andamento' ? ' on' : r.status === 'concluida' ? ' ok' : ''), STATUS[r.status] || r.status || '—'));
     if (s) meta.append(el('span', 'chip ' + s.cls, s.txt));
     if (r.prioridade === 'alta' && aberta(r)) meta.append(el('span', 'chip bad', 'Prioridade alta'));
+    if (r.setor) meta.append(el('span', null, r.setor));
     if (r.categoria) meta.append(el('span', null, r.categoria));
     box.append(meta);
     const p = prog(r);
@@ -253,8 +282,17 @@ footer { color: var(--muted); font-size: .8rem; }
     $('lede').textContent = 'Neste momento: ' + and + ' em andamento, ' + v7 + ' com prazo nos próximos 7 dias e ' + atr + (atr === 1 ? ' atrasada.' : ' atrasadas.');
     const up = new Date(dados.atualizado_em);
     $('atualizado').textContent = isNaN(up) ? '' : 'Última atualização: ' + up.toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
-    lista('hoje', ordenar(abertas.filter((r) => r.foco_em === hoje)), 'Nada marcado como foco hoje. Veja abaixo tudo o que está aberto.');
-    lista('abertas', ordenar(abertas), 'Nenhuma atividade aberta no momento.');
+    const sust = (r) => r.setor === 'Sustentação';
+    [['p', (r) => !sust(r)], ['s', sust]].forEach(([k, f]) => {
+      const a = abertas.filter(f);
+      $(k + '-abertas').textContent = a.length;
+      $(k + '-hoje').textContent = a.filter((r) => r.prazo === hoje).length;
+      const at = a.filter((r) => ehData(r.prazo) && r.prazo < hoje).length;
+      $(k + '-atr').textContent = at; $(k + '-atr').classList.toggle('alert', at > 0);
+      $(k + '-foco').textContent = a.filter((r) => r.foco_em === hoje).length;
+      lista('hoje-' + k, ordenar(a.filter((r) => r.foco_em === hoje)), 'Nada em foco hoje neste setor.');
+      lista('abertas-' + k, ordenar(a), 'Nenhuma atividade aberta neste setor.');
+    });
     timeline(rows);
     lista('concluidas', rows.filter((r) => r.status === 'concluida').sort((x, y) => String(y.concluida_em).localeCompare(String(x.concluida_em))), 'Nenhuma atividade concluída ainda.');
   }
