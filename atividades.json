@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T11:34:40.000Z",
+  "atualizado_em": "2026-12-04T12:01:50.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -475,15 +475,25 @@
       "id": "cameras-augusto-hikcentral",
       "titulo": "Inserir 6 câmeras no HikCentral (passadas pelo Augusto)",
       "categoria": "Projeto",
-      "status": "a_fazer",
+      "status": "aguardando",
       "prioridade": "alta",
       "progresso": 0,
       "inicio": "2026-12-04",
       "prazo": "2026-12-04",
       "para": "Augusto",
       "foco_em": "2026-12-04",
-      "proxima_etapa": "Inserir no HikCentral as 6 câmeras passadas pelo Augusto. Tarefa em foco de hoje; entrega até o fim do dia 04/12.",
+      "proxima_etapa": "Pedido a informação de em qual gravador estão as 6 câmeras; aguardando retorno para inserir no HikCentral.",
       "etapas": [
+        {
+          "texto": "Solicitar em qual gravador estão as 6 câmeras",
+          "feita": true,
+          "data": "2026-12-04"
+        },
+        {
+          "texto": "Receber a informação do gravador",
+          "feita": false,
+          "data": null
+        },
         {
           "texto": "Inserir as 6 câmeras no HikCentral",
           "feita": false,
@@ -491,7 +501,7 @@
         }
       ],
       "criado_em": "2026-12-04T10:23:00.000Z",
-      "atualizado_em": "2026-12-04T10:55:00.000Z",
+      "atualizado_em": "2026-12-04T12:01:50.000Z",
       "concluida_em": null,
       "setor": "Projeto"
     },
