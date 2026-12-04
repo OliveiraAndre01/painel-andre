@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T10:55:30.000Z",
+  "atualizado_em": "2026-12-04T10:56:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -99,7 +99,7 @@
       "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-04T10:29:00.000Z",
+      "atualizado_em": "2026-12-04T10:56:00.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:17:00.000Z",
@@ -145,7 +145,7 @@
       "status": "a_fazer",
       "titulo": "Correções e melhorias pós-teste de intrusão",
       "id": "correcoes-intrusao",
-      "setor": "Projeto"
+      "setor": "Sustentação"
     },
     {
       "atualizado_em": "2026-12-02T16:10:00.000Z",
