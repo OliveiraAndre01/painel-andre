@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T12:29:30.000Z",
+  "atualizado_em": "2026-12-04T12:29:40.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -99,7 +99,7 @@
       "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-04T12:12:40.000Z",
+      "atualizado_em": "2026-12-04T12:29:40.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:17:00.000Z",
@@ -125,7 +125,7 @@
       "para": "Leandro",
       "prazo": "2026-12-11",
       "prioridade": "media",
-      "progresso": 0,
+      "progresso": 20,
       "proxima_etapa": "Hoje 04/12 às 14h: passar os conhecimentos para o Leandro, para que ele aplique as correções nas demais câmeras. Prazo de no máximo 5 dias úteis, até sexta 11/12.",
       "status": "a_fazer",
       "titulo": "Correções e melhorias pós-teste de intrusão",
@@ -433,7 +433,7 @@
       "categoria": "Treinamento",
       "status": "em_andamento",
       "prioridade": "alta",
-      "progresso": 20,
+      "progresso": 0,
       "inicio": "2026-12-04",
       "prazo": "2026-12-04",
       "para": "Pessoal da AUDAK",
@@ -452,7 +452,7 @@
         }
       ],
       "criado_em": "2026-12-03T19:35:20.000Z",
-      "atualizado_em": "2026-12-04T12:29:30.000Z",
+      "atualizado_em": "2026-12-04T12:29:40.000Z",
       "concluida_em": null,
       "setor": "Projeto"
     },
