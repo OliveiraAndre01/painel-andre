@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T10:56:00.000Z",
+  "atualizado_em": "2026-12-04T11:34:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -524,23 +524,33 @@
       "titulo": "Renomear câmeras da ORG 004",
       "categoria": "Sustentação",
       "setor": "Sustentação",
-      "status": "a_fazer",
+      "status": "aguardando",
       "prioridade": "media",
-      "progresso": 0,
+      "progresso": 80,
       "inicio": "2026-12-04",
       "prazo": "2026-12-04",
-      "para": null,
+      "para": "Rodrigo",
       "foco_em": "2026-12-04",
-      "proxima_etapa": "Renomear as câmeras da ORG 004. Etapa única, conclusão hoje (04/12).",
+      "proxima_etapa": "Câmeras renomeadas. Aguardando o Rodrigo enviar o IP da nova câmera a ser adicionada.",
       "etapas": [
         {
           "texto": "Renomear as câmeras da ORG 004",
+          "feita": true,
+          "data": "2026-12-04"
+        },
+        {
+          "texto": "Receber do Rodrigo o IP da nova câmera",
+          "feita": false,
+          "data": null
+        },
+        {
+          "texto": "Adicionar a nova câmera",
           "feita": false,
           "data": null
         }
       ],
       "criado_em": "2026-12-04T10:54:00.000Z",
-      "atualizado_em": "2026-12-04T10:54:00.000Z",
+      "atualizado_em": "2026-12-04T11:34:00.000Z",
       "concluida_em": null
     }
   ]
