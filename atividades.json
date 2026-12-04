@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T12:12:40.000Z",
+  "atualizado_em": "2026-12-04T12:13:30.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -365,7 +365,7 @@
       "setor": "Sustentação"
     },
     {
-      "atualizado_em": "2026-12-03T19:29:50.000Z",
+      "atualizado_em": "2026-12-04T12:13:30.000Z",
       "categoria": "Relatório",
       "concluida_em": null,
       "criado_em": "2026-12-02T14:40:00.000Z",
@@ -383,7 +383,7 @@
         {
           "data": null,
           "feita": false,
-          "texto": "Resolver o envio automático por e-mail (servidor na rede interna sem acesso ao SMTP do Office 365)"
+          "texto": "Resolver o envio automático por e-mail (servidor na rede interna sem acesso ao SMTP do Office 365) ou encontrar uma alternativa, por exemplo via API"
         }
       ],
       "foco_em": "2026-12-04",
@@ -392,7 +392,7 @@
       "prazo": null,
       "prioridade": "media",
       "progresso": 50,
-      "proxima_etapa": "Função configurada no HikCentral e relatório testado. Falta o envio automático por e-mail: o servidor está na rede interna sem acesso ao SMTP do Office 365; buscando alternativa.",
+      "proxima_etapa": "Função configurada no HikCentral e relatório testado. Falta o envio automático: resolver o acesso ao SMTP do Office 365 a partir da rede interna ou usar uma alternativa, como envio via API.",
       "status": "em_andamento",
       "titulo": "Relatório automatizado do HikCentral (gravações)",
       "id": "relatorio-hikcentral",
