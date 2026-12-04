@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T12:01:50.000Z",
+  "atualizado_em": "2026-12-04T12:02:50.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -509,15 +509,25 @@
       "id": "cameras-caldeiraria-nomes",
       "titulo": "Atualizar nomes e posição das 16 câmeras novas da caldeiraria",
       "categoria": "Projeto",
-      "status": "a_fazer",
+      "status": "aguardando",
       "prioridade": "alta",
       "progresso": 0,
       "inicio": "2026-12-04",
       "prazo": "2026-12-04",
       "para": "Alex",
       "foco_em": "2026-12-04",
-      "proxima_etapa": "Atualizar os nomes e a posição das 16 câmeras novas da caldeiraria passadas pelo Alex. Tarefa em foco de hoje; entrega até o fim do dia 04/12.",
+      "proxima_etapa": "Pedida ao Alex a lista dos IPs por nome das câmeras; aguardando retorno para atualizar nomes e posição.",
       "etapas": [
+        {
+          "texto": "Solicitar ao Alex a lista dos IPs por nome das câmeras",
+          "feita": true,
+          "data": "2026-12-04"
+        },
+        {
+          "texto": "Receber a lista do Alex",
+          "feita": false,
+          "data": null
+        },
         {
           "texto": "Atualizar nomes e posição das 16 câmeras da caldeiraria",
           "feita": false,
@@ -525,7 +535,7 @@
         }
       ],
       "criado_em": "2026-12-04T10:24:00.000Z",
-      "atualizado_em": "2026-12-04T10:24:00.000Z",
+      "atualizado_em": "2026-12-04T12:02:50.000Z",
       "concluida_em": null,
       "setor": "Projeto"
     },
