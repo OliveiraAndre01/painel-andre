@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T10:29:00.000Z",
+  "atualizado_em": "2026-12-04T10:54:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -518,6 +518,30 @@
       "atualizado_em": "2026-12-04T10:24:00.000Z",
       "concluida_em": null,
       "setor": "Projeto"
+    },
+    {
+      "id": "renomear-cameras-org004",
+      "titulo": "Renomear câmeras da ORG 004",
+      "categoria": "Sustentação",
+      "setor": "Sustentação",
+      "status": "a_fazer",
+      "prioridade": "media",
+      "progresso": 0,
+      "inicio": "2026-12-04",
+      "prazo": "2026-12-04",
+      "para": null,
+      "foco_em": "2026-12-04",
+      "proxima_etapa": "Renomear as câmeras da ORG 004. Etapa única, conclusão hoje (04/12).",
+      "etapas": [
+        {
+          "texto": "Renomear as câmeras da ORG 004",
+          "feita": false,
+          "data": null
+        }
+      ],
+      "criado_em": "2026-12-04T10:54:00.000Z",
+      "atualizado_em": "2026-12-04T10:54:00.000Z",
+      "concluida_em": null
     }
   ]
 }
