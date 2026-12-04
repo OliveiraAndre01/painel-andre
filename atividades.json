@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T12:13:30.000Z",
+  "atualizado_em": "2026-12-04T12:14:10.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -544,18 +544,13 @@
           "data": "2026-12-04"
         },
         {
-          "texto": "Receber do Rodrigo o IP da nova câmera",
-          "feita": false,
-          "data": null
-        },
-        {
-          "texto": "Adicionar a nova câmera",
+          "texto": "Receber do Rodrigo o IP da nova câmera e adicioná-la",
           "feita": false,
           "data": null
         }
       ],
       "criado_em": "2026-12-04T10:54:00.000Z",
-      "atualizado_em": "2026-12-04T11:34:40.000Z",
+      "atualizado_em": "2026-12-04T12:14:10.000Z",
       "concluida_em": null
     },
     {
