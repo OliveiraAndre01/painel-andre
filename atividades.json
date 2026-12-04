@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T12:10:40.000Z",
+  "atualizado_em": "2026-12-04T12:12:40.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -99,40 +99,25 @@
       "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-04T10:56:00.000Z",
+      "atualizado_em": "2026-12-04T12:12:40.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:17:00.000Z",
       "etapas": [
         {
-          "data": null,
+          "texto": "Testes de intrusão e levantamento dos problemas",
           "feita": true,
-          "texto": "Testes de intrusão e levantamento dos problemas"
+          "data": null
         },
         {
-          "data": null,
+          "texto": "04/12 às 14h: passar os conhecimentos para o Leandro",
           "feita": false,
-          "texto": "04/12 às 14h: passar os conhecimentos para o Leandro"
+          "data": null
         },
         {
-          "data": null,
+          "texto": "Leandro aplica as correções e as melhorias de lente, throughput e imagem noturna nas demais câmeras (até 11/12)",
           "feita": false,
-          "texto": "Leandro aplica as correções nas demais câmeras (até 11/12)"
-        },
-        {
-          "data": null,
-          "feita": false,
-          "texto": "Melhorias de lente"
-        },
-        {
-          "data": null,
-          "feita": false,
-          "texto": "Melhorias de throughput"
-        },
-        {
-          "data": null,
-          "feita": false,
-          "texto": "Melhorias de qualidade de imagem noturna"
+          "data": null
         }
       ],
       "foco_em": "2026-12-04",
