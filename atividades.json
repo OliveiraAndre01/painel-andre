@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T10:28:00.000Z",
+  "atualizado_em": "2026-12-04T10:29:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -99,7 +99,7 @@
       "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-02T16:17:00.000Z",
+      "atualizado_em": "2026-12-04T10:29:00.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:17:00.000Z",
@@ -112,7 +112,12 @@
         {
           "data": null,
           "feita": false,
-          "texto": "Corrigir os problemas encontrados"
+          "texto": "04/12 às 14h: passar os conhecimentos para o Leandro"
+        },
+        {
+          "data": null,
+          "feita": false,
+          "texto": "Leandro aplica as correções nas demais câmeras (até 11/12)"
         },
         {
           "data": null,
@@ -130,13 +135,13 @@
           "texto": "Melhorias de qualidade de imagem noturna"
         }
       ],
-      "foco_em": null,
+      "foco_em": "2026-12-04",
       "inicio": "2026-12-03",
-      "para": null,
-      "prazo": "2026-12-04",
+      "para": "Leandro",
+      "prazo": "2026-12-11",
       "prioridade": "media",
       "progresso": 0,
-      "proxima_etapa": "Levantamento feito; agora corrigir os problemas e aplicar melhorias de lente, throughput e imagem noturna, alinhado com o Cosme. Começa 03/12 às 10h; entrega até o fim do dia 04/12.",
+      "proxima_etapa": "Hoje 04/12 às 14h: passar os conhecimentos para o Leandro, para que ele aplique as correções nas demais câmeras. Prazo de no máximo 5 dias úteis, até sexta 11/12.",
       "status": "a_fazer",
       "titulo": "Correções e melhorias pós-teste de intrusão",
       "id": "correcoes-intrusao",
