@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T11:34:00.000Z",
+  "atualizado_em": "2026-12-04T11:34:40.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -528,7 +528,7 @@
       "prioridade": "media",
       "progresso": 80,
       "inicio": "2026-12-04",
-      "prazo": "2026-12-04",
+      "prazo": "2026-12-09",
       "para": "Rodrigo",
       "foco_em": "2026-12-04",
       "proxima_etapa": "Câmeras renomeadas. Aguardando o Rodrigo enviar o IP da nova câmera a ser adicionada.",
@@ -550,7 +550,7 @@
         }
       ],
       "criado_em": "2026-12-04T10:54:00.000Z",
-      "atualizado_em": "2026-12-04T11:34:00.000Z",
+      "atualizado_em": "2026-12-04T11:34:40.000Z",
       "concluida_em": null
     }
   ]
