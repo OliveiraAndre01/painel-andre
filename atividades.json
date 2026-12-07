@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T16:04:30.000Z",
+  "atualizado_em": "2026-12-07T12:00:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -431,14 +431,14 @@
       "id": "treinamento-gmud",
       "titulo": "Treinamento GMUD (com o pessoal da AUDAK)",
       "categoria": "Treinamento",
-      "status": "em_andamento",
+      "status": "concluida",
       "prioridade": "alta",
-      "progresso": 0,
+      "progresso": 100,
       "inicio": "2026-12-04",
       "prazo": "2026-12-04",
       "para": "Pessoal da AUDAK",
       "foco_em": "2026-12-04",
-      "proxima_etapa": "Treinamento confirmado para hoje (04/12) às 15h com o pessoal da AUDAK.",
+      "proxima_etapa": "Treinamento GMUD realizado em 04/12 às 15h com o pessoal da AUDAK.",
       "etapas": [
         {
           "texto": "Perguntar ao João o horário e a disponibilidade de quem vai dar o treinamento",
@@ -447,13 +447,13 @@
         },
         {
           "texto": "Participar do treinamento GMUD com o pessoal da AUDAK (04/12 às 15h)",
-          "feita": false,
-          "data": null
+          "feita": true,
+          "data": "2026-12-04"
         }
       ],
       "criado_em": "2026-12-03T19:35:20.000Z",
-      "atualizado_em": "2026-12-04T16:04:30.000Z",
-      "concluida_em": null,
+      "atualizado_em": "2026-12-07T12:00:00.000Z",
+      "concluida_em": "2026-12-04",
       "setor": "Projeto"
     },
     {
