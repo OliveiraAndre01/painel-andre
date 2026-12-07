@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T14:48:00.000Z",
+  "atualizado_em": "2026-12-07T14:49:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -416,10 +416,10 @@
       "prioridade": "media",
       "progresso": 0,
       "inicio": "2026-12-07",
-      "prazo": "2026-12-10",
+      "prazo": "2026-12-08",
       "para": null,
       "foco_em": null,
-      "proxima_etapa": "Verificar as câmeras da ferramentaria e atualizar o inventário. Novo prazo: quinta, 10/12.",
+      "proxima_etapa": "Verificar as câmeras da ferramentaria e atualizar o inventário. Prazo: terça, 08/12.",
       "etapas": [
         {
           "texto": "Verificar as câmeras da ferramentaria",
@@ -433,7 +433,7 @@
         }
       ],
       "criado_em": "2026-12-03T19:23:30.000Z",
-      "atualizado_em": "2026-12-07T14:42:30.000Z",
+      "atualizado_em": "2026-12-07T14:49:00.000Z",
       "concluida_em": null,
       "setor": "Sustentação"
     },
