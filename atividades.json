@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T14:31:00.000Z",
+  "atualizado_em": "2026-12-07T14:36:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -50,7 +50,7 @@
       "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-04T12:06:00.000Z",
+      "atualizado_em": "2026-12-07T14:36:00.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T14:57:00.000Z",
@@ -76,23 +76,28 @@
           "texto": "Aplicar a nova configuração de 898 kbps"
         },
         {
-          "data": null,
-          "feita": false,
-          "texto": "04/12 às 15h: acompanhar os resultados das últimas 24 horas e extrair as informações"
+          "texto": "04/12 às 15h: acompanhar os resultados das últimas 24 horas e extrair as informações",
+          "feita": true,
+          "data": "2026-12-04"
         },
         {
-          "data": null,
+          "texto": "Mudar para a última configuração de testes",
+          "feita": true,
+          "data": "2026-12-04"
+        },
+        {
+          "texto": "07/12 às 15h: acompanhar os resultados da última configuração de testes e extrair as informações (etapa final)",
           "feita": false,
-          "texto": "Mudar para a última configuração de testes"
+          "data": null
         }
       ],
-      "foco_em": "2026-12-04",
+      "foco_em": "2026-12-07",
       "inicio": "2026-12-02",
       "para": "Time da AUDAK",
-      "prazo": "2026-12-04",
+      "prazo": "2026-12-07",
       "prioridade": "media",
-      "progresso": 70,
-      "proxima_etapa": "Hoje 04/12 às 15h: acompanhar os resultados das últimas 24 horas, extrair as informações e mudar para a última configuração de testes.",
+      "progresso": 90,
+      "proxima_etapa": "Última etapa hoje (07/12) às 15h: acompanhar os resultados da última configuração de testes e extrair as informações.",
       "status": "em_andamento",
       "titulo": "Câmera de testes em rede LTE (com a AUDAK)",
       "id": "camera-lte-udac",
