@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T14:47:00.000Z",
+  "atualizado_em": "2026-12-07T14:48:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -104,7 +104,7 @@
       "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-04T12:29:40.000Z",
+      "atualizado_em": "2026-12-07T14:48:00.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:17:00.000Z",
@@ -116,8 +116,8 @@
         },
         {
           "texto": "04/12 às 14h: passar os conhecimentos para o Leandro",
-          "feita": false,
-          "data": null
+          "feita": true,
+          "data": "2026-12-04"
         },
         {
           "texto": "Leandro aplica as correções e as melhorias de lente, throughput e imagem noturna nas demais câmeras (até 11/12)",
@@ -130,9 +130,9 @@
       "para": "Leandro",
       "prazo": "2026-12-11",
       "prioridade": "media",
-      "progresso": 20,
-      "proxima_etapa": "Hoje 04/12 às 14h: passar os conhecimentos para o Leandro, para que ele aplique as correções nas demais câmeras. Prazo de no máximo 5 dias úteis, até sexta 11/12.",
-      "status": "a_fazer",
+      "progresso": 40,
+      "proxima_etapa": "Conhecimentos repassados ao Leandro em 04/12. Agora o Leandro aplica as correções e melhorias (lente, throughput, imagem noturna) nas demais câmeras, até sexta 11/12.",
+      "status": "em_andamento",
       "titulo": "Correções e melhorias pós-teste de intrusão",
       "id": "correcoes-intrusao",
       "setor": "Sustentação"
