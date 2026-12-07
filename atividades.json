@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T14:43:00.000Z",
+  "atualizado_em": "2026-12-07T14:47:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -370,7 +370,7 @@
       "setor": "Sustentação"
     },
     {
-      "atualizado_em": "2026-12-04T12:27:00.000Z",
+      "atualizado_em": "2026-12-07T14:47:00.000Z",
       "categoria": "Relatório",
       "concluida_em": null,
       "criado_em": "2026-12-02T14:40:00.000Z",
@@ -386,6 +386,11 @@
           "texto": "Relatório testado e gerado corretamente"
         },
         {
+          "texto": "Enviar requisição por e-mail ao Gameiro para liberação da porta e da funcionalidade",
+          "feita": false,
+          "data": null
+        },
+        {
           "data": null,
           "feita": false,
           "texto": "Resolver o envio automático por e-mail (servidor na rede interna sem acesso ao SMTP do Office 365) ou encontrar uma alternativa, por exemplo via API"
@@ -397,7 +402,7 @@
       "prazo": "2026-12-10",
       "prioridade": "media",
       "progresso": 50,
-      "proxima_etapa": "Função configurada no HikCentral e relatório testado. Falta o envio automático: resolver o acesso ao SMTP do Office 365 a partir da rede interna ou usar uma alternativa, como envio via API.",
+      "proxima_etapa": "Enviar requisição por e-mail ao Gameiro para liberar a porta e a funcionalidade do envio automático (SMTP do Office 365). Alternativa: envio via API.",
       "status": "em_andamento",
       "titulo": "Relatório automatizado do HikCentral (gravações)",
       "id": "relatorio-hikcentral",
