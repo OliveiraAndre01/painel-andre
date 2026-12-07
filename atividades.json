@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T14:41:00.000Z",
+  "atualizado_em": "2026-12-07T14:42:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -273,7 +273,7 @@
       "setor": "Sustentação"
     },
     {
-      "atualizado_em": "2026-12-03T19:19:30.000Z",
+      "atualizado_em": "2026-12-07T14:42:00.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-03T19:18:30.000Z",
@@ -287,10 +287,10 @@
       "foco_em": null,
       "inicio": "2026-12-04",
       "para": "Time de sustentação (Rodrigo e Leandro)",
-      "prazo": "2026-12-08",
+      "prazo": "2026-12-11",
       "prioridade": "media",
       "progresso": 0,
-      "proxima_etapa": "Criar com a sustentação a metodologia para revisar a integridade das gravações no Pstor e nos gravadores. Começa 04/12 às 14h; entrega terça 08/12.",
+      "proxima_etapa": "Criar com a sustentação a metodologia para revisar a integridade das gravações no Pstor e nos gravadores. Novo prazo: sexta, 11/12.",
       "status": "a_fazer",
       "titulo": "Metodologia de revisão da integridade das gravações (Pstor e gravadores)",
       "id": "metodologia-integridade-gravacoes",
