@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T13:39:00.000Z",
+  "atualizado_em": "2026-12-07T13:40:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -506,12 +506,12 @@
       "categoria": "Projeto",
       "status": "em_andamento",
       "prioridade": "alta",
-      "progresso": 20,
+      "progresso": 75,
       "inicio": "2026-12-04",
-      "prazo": "2026-12-04",
+      "prazo": "2026-12-08",
       "para": "Alex",
       "foco_em": "2026-12-04",
-      "proxima_etapa": "Lista recebida do Alex. Agora: identificar as portas do switch e o IP de cada uma das 14 câmeras e depois atualizar nomes e posição.",
+      "proxima_etapa": "Portas do switch e IPs das 14 câmeras identificados (07/12). Agora: atualizar nomes e posição das câmeras até 08/12.",
       "etapas": [
         {
           "texto": "Solicitar ao Alex a lista dos IPs por nome das câmeras",
@@ -525,8 +525,8 @@
         },
         {
           "texto": "Identificar as portas do switch e o IP de cada câmera (14 câmeras)",
-          "feita": false,
-          "data": null
+          "feita": true,
+          "data": "2026-12-07"
         },
         {
           "texto": "Atualizar nomes e posição das 14 câmeras da caldeiraria",
@@ -535,7 +535,7 @@
         }
       ],
       "criado_em": "2026-12-04T10:24:00.000Z",
-      "atualizado_em": "2026-12-04T12:50:40.000Z",
+      "atualizado_em": "2026-12-07T13:40:00.000Z",
       "concluida_em": null,
       "setor": "Projeto"
     },
