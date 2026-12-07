@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T14:39:00.000Z",
+  "atualizado_em": "2026-12-07T14:41:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -336,7 +336,7 @@
       "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-02T16:07:00.000Z",
+      "atualizado_em": "2026-12-07T14:41:00.000Z",
       "categoria": "Relatório",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:06:00.000Z",
@@ -354,16 +354,16 @@
         {
           "data": null,
           "feita": false,
-          "texto": "Entregar ao Renato até 04/12 às 18h"
+          "texto": "Entregar ao Renato até sexta, 11/12"
         }
       ],
       "foco_em": null,
       "inicio": "2026-12-03",
       "para": "Renato",
-      "prazo": "2026-12-04",
+      "prazo": "2026-12-11",
       "prioridade": "media",
       "progresso": 0,
-      "proxima_etapa": "Reunir 30 dias de monitoramento e verificar se o uso do armazenamento foi resolvido. Começa 03/12 às 10h; entrega 04/12 até 18h.",
+      "proxima_etapa": "Reunir 30 dias de monitoramento e verificar se o uso do armazenamento foi resolvido. Novo prazo de entrega ao Renato: sexta, 11/12.",
       "status": "a_fazer",
       "titulo": "Consolidar dados de monitoramento do Pstor",
       "id": "pstore-consolidacao",
