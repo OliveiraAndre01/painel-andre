@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T13:40:00.000Z",
+  "atualizado_em": "2026-12-07T14:31:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -573,24 +573,24 @@
       "titulo": "Revisar o documento de GMUD montado pelo Alex",
       "categoria": "Documentação",
       "setor": "Projeto",
-      "status": "a_fazer",
+      "status": "concluida",
       "prioridade": "alta",
-      "progresso": 0,
+      "progresso": 100,
       "inicio": "2026-12-04",
       "prazo": "2026-12-04",
       "para": "Alex",
       "foco_em": "2026-12-04",
-      "proxima_etapa": "Revisar o documento de GMUD montado pelo Alex. Entrega hoje (04/12).",
+      "proxima_etapa": "Revisão do documento de GMUD do Alex concluída.",
       "etapas": [
         {
           "texto": "Revisar o documento de GMUD do Alex",
-          "feita": false,
-          "data": null
+          "feita": true,
+          "data": "2026-12-04"
         }
       ],
       "criado_em": "2026-12-04T12:10:40.000Z",
-      "atualizado_em": "2026-12-04T12:10:40.000Z",
-      "concluida_em": null
+      "atualizado_em": "2026-12-07T14:31:00.000Z",
+      "concluida_em": "2026-12-04"
     }
   ]
 }
