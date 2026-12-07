@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T14:50:00.000Z",
+  "atualizado_em": "2026-12-07T14:51:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -609,7 +609,7 @@
       "setor": "Projeto",
       "status": "em_andamento",
       "prioridade": "alta",
-      "progresso": 33,
+      "progresso": 50,
       "inicio": "2026-12-04",
       "prazo": "2026-12-08",
       "para": null,
@@ -633,7 +633,7 @@
         }
       ],
       "criado_em": "2026-12-07T14:50:00.000Z",
-      "atualizado_em": "2026-12-07T14:50:00.000Z",
+      "atualizado_em": "2026-12-07T14:51:00.000Z",
       "concluida_em": null
     }
   ]
