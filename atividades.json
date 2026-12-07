@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T14:49:00.000Z",
+  "atualizado_em": "2026-12-07T14:50:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -601,6 +601,40 @@
       "criado_em": "2026-12-04T12:10:40.000Z",
       "atualizado_em": "2026-12-07T14:31:00.000Z",
       "concluida_em": "2026-12-04"
+    },
+    {
+      "id": "confeccao-gmud",
+      "titulo": "Confecção GMUD",
+      "categoria": "Projeto",
+      "setor": "Projeto",
+      "status": "em_andamento",
+      "prioridade": "alta",
+      "progresso": 33,
+      "inicio": "2026-12-04",
+      "prazo": "2026-12-08",
+      "para": null,
+      "foco_em": "2026-12-07",
+      "proxima_etapa": "Prioridade nº 1. Treinamento feito; agora aguardando a liberação da função no Requestia para depois inserir a requisição no painel. Prazo 08/12.",
+      "etapas": [
+        {
+          "texto": "Treinamento GMUD",
+          "feita": true,
+          "data": "2026-12-04"
+        },
+        {
+          "texto": "Liberação da função no Requestia (em aberto)",
+          "feita": false,
+          "data": null
+        },
+        {
+          "texto": "Inserir a requisição no painel",
+          "feita": false,
+          "data": null
+        }
+      ],
+      "criado_em": "2026-12-07T14:50:00.000Z",
+      "atualizado_em": "2026-12-07T14:50:00.000Z",
+      "concluida_em": null
     }
   ]
 }
