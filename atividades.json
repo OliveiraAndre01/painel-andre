@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T14:38:00.000Z",
+  "atualizado_em": "2026-12-07T14:39:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -465,14 +465,14 @@
       "id": "cameras-augusto-hikcentral",
       "titulo": "Inserir 6 câmeras no HikCentral (passadas pelo Augusto)",
       "categoria": "Projeto",
-      "status": "aguardando",
+      "status": "em_andamento",
       "prioridade": "alta",
-      "progresso": 20,
+      "progresso": 80,
       "inicio": "2026-12-04",
       "prazo": "2026-12-08",
       "para": "Augusto / Leandro",
       "foco_em": "2026-12-07",
-      "proxima_etapa": "Aguardando a equipe de campo. Hoje (07/12): cobrar o time de projetos pelas informações para inserir as 6 câmeras no HikCentral.",
+      "proxima_etapa": "Baseline confirmada e informações cobradas do time de projetos (07/12). Agora: inserir as 6 câmeras no HikCentral até 08/12.",
       "etapas": [
         {
           "texto": "Solicitar em qual gravador estão as 6 câmeras",
@@ -486,13 +486,13 @@
         },
         {
           "texto": "Confirmar a baseline antes de subir ao HikCentral (com o Leandro)",
-          "feita": false,
-          "data": null
+          "feita": true,
+          "data": "2026-12-07"
         },
         {
           "texto": "Cobrar o time de projetos pelas informações para inserção no HikCentral (aguardando equipe de campo)",
-          "feita": false,
-          "data": null
+          "feita": true,
+          "data": "2026-12-07"
         },
         {
           "texto": "Inserir as 6 câmeras no HikCentral",
@@ -501,7 +501,7 @@
         }
       ],
       "criado_em": "2026-12-04T10:23:00.000Z",
-      "atualizado_em": "2026-12-07T14:38:00.000Z",
+      "atualizado_em": "2026-12-07T14:39:00.000Z",
       "concluida_em": null,
       "setor": "Projeto"
     },
