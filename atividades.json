@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T14:42:30.000Z",
+  "atualizado_em": "2026-12-07T14:43:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -549,14 +549,14 @@
       "titulo": "Renomear câmeras da ORG 004",
       "categoria": "Sustentação",
       "setor": "Sustentação",
-      "status": "aguardando",
+      "status": "concluida",
       "prioridade": "media",
-      "progresso": 80,
+      "progresso": 100,
       "inicio": "2026-12-04",
       "prazo": "2026-12-09",
       "para": "Rodrigo",
       "foco_em": "2026-12-04",
-      "proxima_etapa": "Câmeras renomeadas. Aguardando o Rodrigo enviar o IP da nova câmera a ser adicionada.",
+      "proxima_etapa": "Câmeras da ORG 004 renomeadas e nova câmera adicionada. Tarefa concluída em 07/12.",
       "etapas": [
         {
           "texto": "Renomear as câmeras da ORG 004",
@@ -565,13 +565,13 @@
         },
         {
           "texto": "Receber do Rodrigo o IP da nova câmera e adicioná-la",
-          "feita": false,
-          "data": null
+          "feita": true,
+          "data": "2026-12-07"
         }
       ],
       "criado_em": "2026-12-04T10:54:00.000Z",
-      "atualizado_em": "2026-12-04T12:14:10.000Z",
-      "concluida_em": null
+      "atualizado_em": "2026-12-07T14:43:00.000Z",
+      "concluida_em": "2026-12-07"
     },
     {
       "id": "revisar-doc-gmud-alex",
