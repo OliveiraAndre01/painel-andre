@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T14:51:00.000Z",
+  "atualizado_em": "2026-12-07T14:52:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -471,7 +471,7 @@
       "titulo": "Inserir 6 câmeras no HikCentral (passadas pelo Augusto)",
       "categoria": "Projeto",
       "status": "em_andamento",
-      "prioridade": "alta",
+      "prioridade": "media",
       "progresso": 80,
       "inicio": "2026-12-04",
       "prazo": "2026-12-08",
@@ -506,7 +506,7 @@
         }
       ],
       "criado_em": "2026-12-04T10:23:00.000Z",
-      "atualizado_em": "2026-12-07T14:39:00.000Z",
+      "atualizado_em": "2026-12-07T14:52:00.000Z",
       "concluida_em": null,
       "setor": "Projeto"
     },
