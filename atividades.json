@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T14:52:00.000Z",
+  "atualizado_em": "2026-12-07T14:52:30.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -515,7 +515,7 @@
       "titulo": "Atualizar nomes e posição das 14 câmeras novas da caldeiraria",
       "categoria": "Projeto",
       "status": "em_andamento",
-      "prioridade": "alta",
+      "prioridade": "media",
       "progresso": 75,
       "inicio": "2026-12-04",
       "prazo": "2026-12-08",
@@ -545,7 +545,7 @@
         }
       ],
       "criado_em": "2026-12-04T10:24:00.000Z",
-      "atualizado_em": "2026-12-07T13:40:00.000Z",
+      "atualizado_em": "2026-12-07T14:52:30.000Z",
       "concluida_em": null,
       "setor": "Projeto"
     },
