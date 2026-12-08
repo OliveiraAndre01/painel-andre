@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T13:09:00.000Z",
+  "atualizado_em": "2026-12-08T13:10:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -210,7 +210,7 @@
       "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-02T16:19:00.000Z",
+      "atualizado_em": "2026-12-08T13:10:00.000Z",
       "categoria": "Documentação",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:19:00.000Z",
@@ -236,10 +236,10 @@
           "texto": "Definir os pontos que ficaram em aberto"
         }
       ],
-      "foco_em": null,
+      "foco_em": "2026-12-08",
       "inicio": "2026-12-07",
       "para": "Time",
-      "prazo": "2026-12-07",
+      "prazo": "2026-12-08",
       "prioridade": "media",
       "progresso": 0,
       "proxima_etapa": "Consolidar o feedback sobre os padrões e boas práticas, fazer as alterações, marcar a 2ª rodada e definir os pontos em aberto.",
