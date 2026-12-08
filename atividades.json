@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T13:10:00.000Z",
+  "atualizado_em": "2026-12-08T13:15:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -297,7 +297,7 @@
       "setor": "Sustentação"
     },
     {
-      "atualizado_em": "2026-12-04T10:27:00.000Z",
+      "atualizado_em": "2026-12-08T13:15:00.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:05:00.000Z",
@@ -318,18 +318,18 @@
           "data": "2026-12-04"
         },
         {
-          "texto": "Disponibilizar o diretório para o pessoal que vai montar o timelapse (segunda 07/12)",
+          "texto": "Disponibilizar o diretório para o pessoal que vai montar o timelapse",
           "feita": false,
           "data": null
         }
       ],
-      "foco_em": "2026-12-03",
+      "foco_em": "2026-12-08",
       "inicio": "2026-12-02",
       "para": null,
-      "prazo": "2026-12-07",
+      "prazo": "2026-12-08",
       "prioridade": "media",
       "progresso": 90,
-      "proxima_etapa": "NVR no ar e acompanhamento da produção feito. Próxima etapa na segunda 07/12: disponibilizar o diretório para o pessoal responsável por montar o timelapse.",
+      "proxima_etapa": "NVR no ar e acompanhamento da produção feito. Próxima etapa, com novo prazo hoje (08/12): disponibilizar o diretório para o pessoal responsável por montar o timelapse.",
       "status": "em_andamento",
       "titulo": "Subir o NVR virtualizado (FFmpeg)",
       "id": "nvr-ffmpeg",
