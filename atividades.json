@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T22:03:00.000Z",
+  "atualizado_em": "2026-12-08T23:10:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -640,6 +640,35 @@
       "criado_em": "2026-12-07T14:50:00.000Z",
       "atualizado_em": "2026-12-08T13:08:00.000Z",
       "concluida_em": "2026-12-08"
+    },
+    {
+      "id": "inventario-colunas-produtos",
+      "titulo": "Inserir coluna e informações dos produtos no inventário de equipamentos",
+      "categoria": "Inventário",
+      "setor": "Sustentação",
+      "status": "a_fazer",
+      "prioridade": "media",
+      "progresso": 0,
+      "inicio": "2026-12-09",
+      "prazo": "2026-12-09",
+      "para": null,
+      "foco_em": "2026-12-09",
+      "proxima_etapa": "Amanhã (09/12): inserir a coluna e as informações dos produtos no arquivo de inventário de equipamentos. Entrega no mesmo dia.",
+      "etapas": [
+        {
+          "texto": "Inserir a coluna de produtos no arquivo de inventário",
+          "feita": false,
+          "data": null
+        },
+        {
+          "texto": "Preencher as informações dos produtos",
+          "feita": false,
+          "data": null
+        }
+      ],
+      "criado_em": "2026-12-08T23:10:00.000Z",
+      "atualizado_em": "2026-12-08T23:10:00.000Z",
+      "concluida_em": null
     }
   ]
 }
