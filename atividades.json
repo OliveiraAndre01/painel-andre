@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T23:10:00.000Z",
+  "atualizado_em": "2026-12-09T11:37:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -210,7 +210,7 @@
       "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-08T13:10:00.000Z",
+      "atualizado_em": "2026-12-09T11:37:00.000Z",
       "categoria": "Documentação",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:19:00.000Z",
@@ -236,10 +236,10 @@
           "texto": "Definir os pontos que ficaram em aberto"
         }
       ],
-      "foco_em": "2026-12-08",
+      "foco_em": "2026-12-09",
       "inicio": "2026-12-07",
       "para": "Time",
-      "prazo": "2026-12-08",
+      "prazo": "2026-12-09",
       "prioridade": "media",
       "progresso": 0,
       "proxima_etapa": "Consolidar o feedback sobre os padrões e boas práticas, fazer as alterações, marcar a 2ª rodada e definir os pontos em aberto.",
@@ -421,10 +421,10 @@
       "prioridade": "media",
       "progresso": 0,
       "inicio": "2026-12-07",
-      "prazo": "2026-12-08",
+      "prazo": "2026-12-09",
       "para": null,
-      "foco_em": null,
-      "proxima_etapa": "Verificar as câmeras da ferramentaria e atualizar o inventário. Prazo: terça, 08/12.",
+      "foco_em": "2026-12-09",
+      "proxima_etapa": "Verificar as câmeras da ferramentaria e atualizar o inventário. Prazo: hoje, 09/12.",
       "etapas": [
         {
           "texto": "Verificar as câmeras da ferramentaria",
@@ -438,7 +438,7 @@
         }
       ],
       "criado_em": "2026-12-03T19:23:30.000Z",
-      "atualizado_em": "2026-12-07T14:49:00.000Z",
+      "atualizado_em": "2026-12-09T11:37:00.000Z",
       "concluida_em": null,
       "setor": "Sustentação"
     },
@@ -479,10 +479,10 @@
       "prioridade": "media",
       "progresso": 80,
       "inicio": "2026-12-04",
-      "prazo": "2026-12-08",
+      "prazo": "2026-12-09",
       "para": "Augusto / Leandro",
-      "foco_em": "2026-12-07",
-      "proxima_etapa": "Baseline confirmada e informações cobradas do time de projetos (07/12). Agora: inserir as 6 câmeras no HikCentral até 08/12.",
+      "foco_em": "2026-12-09",
+      "proxima_etapa": "Baseline confirmada e informações cobradas do time de projetos (07/12). Agora: inserir as 6 câmeras no HikCentral até hoje, 09/12.",
       "etapas": [
         {
           "texto": "Solicitar em qual gravador estão as 6 câmeras",
@@ -511,7 +511,7 @@
         }
       ],
       "criado_em": "2026-12-04T10:23:00.000Z",
-      "atualizado_em": "2026-12-07T14:52:00.000Z",
+      "atualizado_em": "2026-12-09T11:37:00.000Z",
       "concluida_em": null,
       "setor": "Projeto"
     },
@@ -523,10 +523,10 @@
       "prioridade": "media",
       "progresso": 75,
       "inicio": "2026-12-04",
-      "prazo": "2026-12-08",
+      "prazo": "2026-12-09",
       "para": "Alex",
-      "foco_em": "2026-12-04",
-      "proxima_etapa": "Portas do switch e IPs das 14 câmeras identificados (07/12). Agora: atualizar nomes e posição das câmeras até 08/12.",
+      "foco_em": "2026-12-09",
+      "proxima_etapa": "Portas do switch e IPs das 14 câmeras identificados (07/12). Agora: atualizar nomes e posição das câmeras até hoje, 09/12.",
       "etapas": [
         {
           "texto": "Solicitar ao Alex a lista dos IPs por nome das câmeras",
@@ -550,7 +550,7 @@
         }
       ],
       "criado_em": "2026-12-04T10:24:00.000Z",
-      "atualizado_em": "2026-12-07T14:52:30.000Z",
+      "atualizado_em": "2026-12-09T11:37:00.000Z",
       "concluida_em": null,
       "setor": "Projeto"
     },
