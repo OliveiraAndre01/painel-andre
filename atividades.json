@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T11:37:00.000Z",
+  "atualizado_em": "2026-12-09T12:48:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -668,6 +668,102 @@
       ],
       "criado_em": "2026-12-08T23:10:00.000Z",
       "atualizado_em": "2026-12-08T23:10:00.000Z",
+      "concluida_em": null
+    },
+    {
+      "id": "pull-pstor",
+      "titulo": "Montar o pull no Pstor",
+      "categoria": "Infraestrutura",
+      "setor": "Sustentação",
+      "status": "a_fazer",
+      "prioridade": "alta",
+      "progresso": 0,
+      "inicio": "2026-12-09",
+      "prazo": "2026-12-11",
+      "para": null,
+      "foco_em": "2026-12-09",
+      "proxima_etapa": "Foco total a partir de hoje (09/12). Montar o pull no Pstor. Prazo final: sexta, 11/12.",
+      "etapas": [
+        {
+          "texto": "Montar o pull no Pstor",
+          "feita": false,
+          "data": null
+        }
+      ],
+      "criado_em": "2026-12-09T12:48:00.000Z",
+      "atualizado_em": "2026-12-09T12:48:00.000Z",
+      "concluida_em": null
+    },
+    {
+      "id": "pull-gravador",
+      "titulo": "Montar o pull no gravador",
+      "categoria": "Infraestrutura",
+      "setor": "Sustentação",
+      "status": "a_fazer",
+      "prioridade": "alta",
+      "progresso": 0,
+      "inicio": "2026-12-09",
+      "prazo": "2026-12-11",
+      "para": null,
+      "foco_em": "2026-12-09",
+      "proxima_etapa": "Foco total a partir de hoje (09/12). Montar o pull no gravador. Prazo final: sexta, 11/12.",
+      "etapas": [
+        {
+          "texto": "Montar o pull no gravador",
+          "feita": false,
+          "data": null
+        }
+      ],
+      "criado_em": "2026-12-09T12:48:00.000Z",
+      "atualizado_em": "2026-12-09T12:48:00.000Z",
+      "concluida_em": null
+    },
+    {
+      "id": "passo-a-passo-pull-gravador",
+      "titulo": "Montar o passo a passo da configuração do pull no gravador",
+      "categoria": "Documentação",
+      "setor": "Sustentação",
+      "status": "a_fazer",
+      "prioridade": "alta",
+      "progresso": 0,
+      "inicio": "2026-12-09",
+      "prazo": "2026-12-11",
+      "para": null,
+      "foco_em": "2026-12-09",
+      "proxima_etapa": "Foco total a partir de hoje (09/12). Montar o passo a passo da configuração do pull no gravador. Prazo final: sexta, 11/12.",
+      "etapas": [
+        {
+          "texto": "Montar o passo a passo da configuração do pull no gravador",
+          "feita": false,
+          "data": null
+        }
+      ],
+      "criado_em": "2026-12-09T12:48:00.000Z",
+      "atualizado_em": "2026-12-09T12:48:00.000Z",
+      "concluida_em": null
+    },
+    {
+      "id": "teste-restore-pstor",
+      "titulo": "Teste de restore no Pstor",
+      "categoria": "Infraestrutura",
+      "setor": "Sustentação",
+      "status": "a_fazer",
+      "prioridade": "alta",
+      "progresso": 0,
+      "inicio": "2026-12-09",
+      "prazo": "2026-12-11",
+      "para": null,
+      "foco_em": "2026-12-09",
+      "proxima_etapa": "Foco total a partir de hoje (09/12). Teste de restore no Pstor. Prazo final: sexta, 11/12.",
+      "etapas": [
+        {
+          "texto": "Teste de restore no Pstor",
+          "feita": false,
+          "data": null
+        }
+      ],
+      "criado_em": "2026-12-09T12:48:00.000Z",
+      "atualizado_em": "2026-12-09T12:48:00.000Z",
       "concluida_em": null
     }
   ]
