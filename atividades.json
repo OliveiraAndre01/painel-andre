@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T11:39:30.000Z",
+  "atualizado_em": "2026-12-29T11:40:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -50,7 +50,7 @@
       "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-29T11:39:30.000Z",
+      "atualizado_em": "2026-12-29T11:40:00.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T14:57:00.000Z",
@@ -99,11 +99,11 @@
       "foco_em": "2026-12-29",
       "inicio": "2026-12-02",
       "para": "Time da ALDAK",
-      "prazo": "2026-12-09",
+      "prazo": "2027-01-01",
       "prioridade": "alta",
       "progresso": 90,
-      "proxima_etapa": "Fechamento do projeto solicitado em 29/12. Falta o último teste com o João.",
-      "status": "em_andamento",
+      "proxima_etapa": "Fechamento do projeto solicitado em 29/12. Falta o último teste com o João, ainda sem data (aguardando a resposta dele). Prazo: até o fim desta semana.",
+      "status": "aguardando",
       "titulo": "Câmera de testes em rede LTE (com a ALDAK)",
       "id": "camera-lte-udac",
       "setor": "Projeto"
