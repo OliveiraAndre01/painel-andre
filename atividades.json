@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T11:47:00.000Z",
+  "atualizado_em": "2026-12-29T11:47:30.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -380,7 +380,7 @@
       "setor": "Sustentação"
     },
     {
-      "atualizado_em": "2026-12-07T14:47:00.000Z",
+      "atualizado_em": "2026-12-29T11:47:30.000Z",
       "categoria": "Relatório",
       "concluida_em": null,
       "criado_em": "2026-12-02T14:40:00.000Z",
@@ -409,7 +409,7 @@
       "foco_em": "2026-12-04",
       "inicio": "2026-11-18",
       "para": "Bruna e equipe de sustentação",
-      "prazo": "2026-12-10",
+      "prazo": "2027-01-08",
       "prioridade": "media",
       "progresso": 50,
       "proxima_etapa": "Enviar requisição por e-mail ao Gameiro para liberar a porta e a funcionalidade do envio automático (SMTP do Office 365). Alternativa: envio via API.",
