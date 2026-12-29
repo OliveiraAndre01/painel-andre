@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T13:18:00.000Z",
+  "atualizado_em": "2026-12-29T13:18:30.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -824,7 +824,7 @@
       "id": "zabbix-thresholds-triggers",
       "titulo": "Levantamento de thresholds e triggers para melhorar o monitoramento via SNMP no Zabbix",
       "categoria": "Monitoramento",
-      "setor": "Sustentação",
+      "setor": "Sistemas",
       "status": "a_fazer",
       "prioridade": "media",
       "progresso": 0,
@@ -853,7 +853,7 @@
       "id": "relatorio-pcs-sala-monitoramento",
       "titulo": "Relatório das máquinas da sala de monitoramento e alternativa com decoder",
       "categoria": "Relatório",
-      "setor": "Sustentação",
+      "setor": "Sistemas",
       "status": "a_fazer",
       "prioridade": "media",
       "progresso": 0,
@@ -882,7 +882,7 @@
       "id": "cameras-fu11-fu161",
       "titulo": "Verificar as câmeras FU-11 e FU-161 e adicionar ao HikCentral",
       "categoria": "Câmeras",
-      "setor": "Projeto",
+      "setor": "Sistemas",
       "status": "a_fazer",
       "prioridade": "media",
       "progresso": 0,
