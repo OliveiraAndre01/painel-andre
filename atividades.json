@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T13:03:00.000Z",
+  "atualizado_em": "2026-12-29T13:18:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -876,6 +876,35 @@
       ],
       "criado_em": "2026-12-29T13:03:00.000Z",
       "atualizado_em": "2026-12-29T13:03:00.000Z",
+      "concluida_em": null
+    },
+    {
+      "id": "cameras-fu11-fu161",
+      "titulo": "Verificar as câmeras FU-11 e FU-161 e adicionar ao HikCentral",
+      "categoria": "Câmeras",
+      "setor": "Projeto",
+      "status": "a_fazer",
+      "prioridade": "media",
+      "progresso": 0,
+      "inicio": "2026-12-29",
+      "prazo": null,
+      "para": null,
+      "foco_em": null,
+      "proxima_etapa": "Verificar as 2 câmeras (FU-11 e FU-161) e adicioná-las ao HikCentral.",
+      "etapas": [
+        {
+          "texto": "Verificar as câmeras FU-11 e FU-161",
+          "feita": false,
+          "data": null
+        },
+        {
+          "texto": "Adicionar as 2 câmeras ao HikCentral",
+          "feita": false,
+          "data": null
+        }
+      ],
+      "criado_em": "2026-12-29T13:18:00.000Z",
+      "atualizado_em": "2026-12-29T13:18:00.000Z",
       "concluida_em": null
     }
   ]
