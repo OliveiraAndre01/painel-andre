@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T12:16:00.000Z",
+  "atualizado_em": "2026-12-29T12:37:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -818,6 +818,35 @@
       ],
       "criado_em": "2026-12-29T11:35:00.000Z",
       "atualizado_em": "2026-12-29T11:38:30.000Z",
+      "concluida_em": null
+    },
+    {
+      "id": "zabbix-thresholds-triggers",
+      "titulo": "Levantamento de thresholds e triggers para melhorar o monitoramento via SNMP no Zabbix",
+      "categoria": "Monitoramento",
+      "setor": "Sustentação",
+      "status": "a_fazer",
+      "prioridade": "media",
+      "progresso": 0,
+      "inicio": "2026-12-29",
+      "prazo": null,
+      "para": null,
+      "foco_em": null,
+      "proxima_etapa": "Levantar os thresholds e triggers para melhorar o monitoramento via SNMP no Zabbix.",
+      "etapas": [
+        {
+          "texto": "Levantar thresholds e triggers",
+          "feita": false,
+          "data": null
+        },
+        {
+          "texto": "Aplicar as melhorias no monitoramento via SNMP no Zabbix",
+          "feita": false,
+          "data": null
+        }
+      ],
+      "criado_em": "2026-12-29T12:37:00.000Z",
+      "atualizado_em": "2026-12-29T12:37:00.000Z",
       "concluida_em": null
     }
   ]
