@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T12:48:00.000Z",
+  "atualizado_em": "2026-12-29T11:19:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -765,6 +765,30 @@
       "criado_em": "2026-12-09T12:48:00.000Z",
       "atualizado_em": "2026-12-09T12:48:00.000Z",
       "concluida_em": null
+    },
+    {
+      "id": "entrevista-consultoria-marcos",
+      "titulo": "Entrevista de consultoria com o Marcos Vinicius",
+      "categoria": "Reunião",
+      "setor": "Projeto",
+      "status": "concluida",
+      "prioridade": "media",
+      "progresso": 100,
+      "inicio": "2026-12-29",
+      "prazo": "2026-12-29",
+      "para": "Marcos Vinicius",
+      "foco_em": "2026-12-29",
+      "proxima_etapa": "Entrevista de consultoria finalizada em 29/12.",
+      "etapas": [
+        {
+          "texto": "Entrevista de consultoria com o Marcos Vinicius",
+          "feita": true,
+          "data": "2026-12-29"
+        }
+      ],
+      "criado_em": "2026-12-29T11:19:00.000Z",
+      "atualizado_em": "2026-12-29T11:19:00.000Z",
+      "concluida_em": "2026-12-29"
     }
   ]
 }
