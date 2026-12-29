@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T11:38:30.000Z",
+  "atualizado_em": "2026-12-29T11:39:30.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -50,7 +50,7 @@
       "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-08T22:03:00.000Z",
+      "atualizado_em": "2026-12-29T11:39:30.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T14:57:00.000Z",
@@ -86,18 +86,23 @@
           "data": "2026-12-04"
         },
         {
-          "texto": "07/12 às 15h: acompanhar os resultados da última configuração de testes e extrair as informações (etapa final)",
+          "texto": "Solicitado o fechamento do projeto",
+          "feita": true,
+          "data": "2026-12-29"
+        },
+        {
+          "texto": "Último teste com o João para o fechamento do projeto",
           "feita": false,
           "data": null
         }
       ],
-      "foco_em": "2026-12-09",
+      "foco_em": "2026-12-29",
       "inicio": "2026-12-02",
       "para": "Time da ALDAK",
       "prazo": "2026-12-09",
       "prioridade": "alta",
       "progresso": 90,
-      "proxima_etapa": "Foco total amanhã (09/12): última etapa, acompanhar os resultados da última configuração de testes e extrair as informações.",
+      "proxima_etapa": "Fechamento do projeto solicitado em 29/12. Falta o último teste com o João.",
       "status": "em_andamento",
       "titulo": "Câmera de testes em rede LTE (com a ALDAK)",
       "id": "camera-lte-udac",
