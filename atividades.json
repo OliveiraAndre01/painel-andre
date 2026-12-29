@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T12:08:00.000Z",
+  "atualizado_em": "2026-12-29T12:13:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -676,24 +676,24 @@
       "titulo": "Montar o pool no Pstor",
       "categoria": "Infraestrutura",
       "setor": "Sustentação",
-      "status": "a_fazer",
+      "status": "concluida",
       "prioridade": "alta",
-      "progresso": 0,
+      "progresso": 100,
       "inicio": "2026-12-09",
       "prazo": "2026-12-11",
       "para": null,
       "foco_em": "2026-12-09",
-      "proxima_etapa": "Montar o pool no Pstor. Prazo final: sexta, 11/12.",
+      "proxima_etapa": "Concluída: a retenção no Pstor parte do gravador, onde já foram definidos os 90 dias.",
       "etapas": [
         {
-          "texto": "Montar o pool no Pstor",
-          "feita": false,
-          "data": null
+          "texto": "Concluída: a retenção no Pstor parte do gravador (baixa registrada em 29/12)",
+          "feita": true,
+          "data": "2026-12-29"
         }
       ],
       "criado_em": "2026-12-09T12:48:00.000Z",
-      "atualizado_em": "2026-12-09T12:48:00.000Z",
-      "concluida_em": null
+      "atualizado_em": "2026-12-29T12:13:00.000Z",
+      "concluida_em": "2026-12-29"
     },
     {
       "id": "pull-gravador",
