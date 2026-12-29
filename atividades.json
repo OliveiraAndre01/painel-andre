@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T11:19:00.000Z",
+  "atualizado_em": "2026-12-29T11:35:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -789,6 +789,30 @@
       "criado_em": "2026-12-29T11:19:00.000Z",
       "atualizado_em": "2026-12-29T11:19:00.000Z",
       "concluida_em": "2026-12-29"
+    },
+    {
+      "id": "credenciais-hikcentral",
+      "titulo": "Organização de credenciais no HikCentral",
+      "categoria": "Sustentação",
+      "setor": "Sustentação",
+      "status": "a_fazer",
+      "prioridade": "media",
+      "progresso": 0,
+      "inicio": "2026-12-29",
+      "prazo": "2026-12-29",
+      "para": null,
+      "foco_em": "2026-12-29",
+      "proxima_etapa": "Organizar as credenciais no HikCentral hoje (29/12).",
+      "etapas": [
+        {
+          "texto": "Organizar as credenciais no HikCentral",
+          "feita": false,
+          "data": null
+        }
+      ],
+      "criado_em": "2026-12-29T11:35:00.000Z",
+      "atualizado_em": "2026-12-29T11:35:00.000Z",
+      "concluida_em": null
     }
   ]
 }
