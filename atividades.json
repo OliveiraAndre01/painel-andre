@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T11:45:30.000Z",
+  "atualizado_em": "2026-12-29T11:46:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -215,7 +215,7 @@
       "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-29T11:45:30.000Z",
+      "atualizado_em": "2026-12-29T11:46:00.000Z",
       "categoria": "Documentação",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:19:00.000Z",
@@ -244,10 +244,10 @@
       "foco_em": "2026-12-09",
       "inicio": "2026-12-07",
       "para": "Time",
-      "prazo": "2027-01-13",
+      "prazo": "2027-01-15",
       "prioridade": "media",
       "progresso": 0,
-      "proxima_etapa": "Em aberto. Consolidar o feedback sobre os padrões e boas práticas, fazer as alterações, marcar a 2ª rodada e definir os pontos em aberto. Novo prazo: 13/01/2027.",
+      "proxima_etapa": "Em aberto. Consolidar o feedback sobre os padrões e boas práticas, fazer as alterações, marcar a 2ª rodada e definir os pontos em aberto. Prazo final: fim da segunda semana de janeiro (15/01).",
       "status": "a_fazer",
       "titulo": "Revisar o feedback do time sobre as documentações",
       "id": "feedback-documentacoes",
