@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T12:37:00.000Z",
+  "atualizado_em": "2026-12-29T13:03:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -847,6 +847,35 @@
       ],
       "criado_em": "2026-12-29T12:37:00.000Z",
       "atualizado_em": "2026-12-29T12:37:00.000Z",
+      "concluida_em": null
+    },
+    {
+      "id": "relatorio-pcs-sala-monitoramento",
+      "titulo": "Relatório das máquinas da sala de monitoramento e alternativa com decoder",
+      "categoria": "Relatório",
+      "setor": "Sustentação",
+      "status": "a_fazer",
+      "prioridade": "media",
+      "progresso": 0,
+      "inicio": "2026-12-29",
+      "prazo": null,
+      "para": null,
+      "foco_em": null,
+      "proxima_etapa": "Montar o relatório sobre as máquinas e os recursos dos PCs da sala de monitoramento e, depois, uma alternativa com decoder.",
+      "etapas": [
+        {
+          "texto": "Montar o relatório sobre as máquinas e os recursos dos PCs da sala de monitoramento",
+          "feita": false,
+          "data": null
+        },
+        {
+          "texto": "Montar a alternativa com decoder",
+          "feita": false,
+          "data": null
+        }
+      ],
+      "criado_em": "2026-12-29T13:03:00.000Z",
+      "atualizado_em": "2026-12-29T13:03:00.000Z",
       "concluida_em": null
     }
   ]
