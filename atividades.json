@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T11:56:00.000Z",
+  "atualizado_em": "2026-12-29T12:07:30.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -724,24 +724,24 @@
       "titulo": "Montar o passo a passo da configuração do pull no gravador",
       "categoria": "Documentação",
       "setor": "Sustentação",
-      "status": "a_fazer",
+      "status": "concluida",
       "prioridade": "alta",
-      "progresso": 0,
+      "progresso": 100,
       "inicio": "2026-12-09",
       "prazo": "2026-12-11",
       "para": null,
       "foco_em": "2026-12-09",
-      "proxima_etapa": "Foco total a partir de hoje (09/12). Montar o passo a passo da configuração do pull no gravador. Prazo final: sexta, 11/12.",
+      "proxima_etapa": "Resolvido de outra forma: a retenção de vídeo foi alcançada definindo manualmente 90 dias de retenção no gravador e no HikCentral.",
       "etapas": [
         {
-          "texto": "Montar o passo a passo da configuração do pull no gravador",
-          "feita": false,
-          "data": null
+          "texto": "Problema resolvido de outra forma: retenção de 90 dias definida manualmente no gravador e no HikCentral (baixa registrada em 29/12)",
+          "feita": true,
+          "data": "2026-12-29"
         }
       ],
       "criado_em": "2026-12-09T12:48:00.000Z",
-      "atualizado_em": "2026-12-09T12:48:00.000Z",
-      "concluida_em": null
+      "atualizado_em": "2026-12-29T12:07:30.000Z",
+      "concluida_em": "2026-12-29"
     },
     {
       "id": "teste-restore-pstor",
