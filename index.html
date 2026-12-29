@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Painel do André</title>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
 <meta name="description" content="Atividades em andamento, prazos e progresso do André.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -27,7 +30,7 @@
   font-family: Inter, "Segoe UI", Roboto, system-ui, -apple-system, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #111418; --panel: #1a1e23; --fg: #ffffff; --muted: #a9adb3; --line: #2c3138; --ok: #6cc28f; --warn: #e3a54a; --bad: #e0705e; --accent: #ffffff; --brand: #D4573F; --track: #2c3138; }
+  :root { --bg: #111418; --panel: #1a1e23; --fg: #ffffff; --muted: #a9adb3; --line: #2c3138; --ok: #6cc28f; --warn: #e3a54a; --bad: #e0705e; --accent: #ffffff; --brand: #E0735F; --track: #2c3138; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.45; }
@@ -36,7 +39,7 @@ h1 { font-weight: 700; font-size: 2rem; margin: 0; letter-spacing: -.01em; }
 .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
 .brand img { height: 40px; width: auto; }
 .brand .bn { font-weight: 800; font-size: 1.3rem; line-height: 1; letter-spacing: .01em; }
-.brand .bs { font-size: .68rem; letter-spacing: .3em; color: var(--brand); font-weight: 600; margin-top: 4px; }
+.brand .bs { font-size: .68rem; letter-spacing: .22em; color: var(--brand); font-weight: 600; margin-top: 4px; }
 .rule { width: 64px; height: 3px; background: var(--brand); margin-bottom: 12px; }
 .logo-escuro { display: none; }
 @media (prefers-color-scheme: dark) { .logo-claro { display: none; } .logo-escuro { display: block; } }
