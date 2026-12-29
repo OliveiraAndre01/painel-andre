@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T12:14:00.000Z",
+  "atualizado_em": "2026-12-29T12:14:30.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -109,7 +109,7 @@
       "setor": "Projeto"
     },
     {
-      "atualizado_em": "2026-12-29T12:14:00.000Z",
+      "atualizado_em": "2026-12-29T12:14:30.000Z",
       "categoria": "Projeto",
       "concluida_em": null,
       "criado_em": "2026-12-02T16:17:00.000Z",
@@ -133,10 +133,10 @@
       "foco_em": "2026-12-29",
       "inicio": "2026-12-03",
       "para": "Leandro",
-      "prazo": "2026-12-11",
+      "prazo": "2027-01-08",
       "prioridade": "media",
       "progresso": 40,
-      "proxima_etapa": "Em andamento. Próxima etapa: acompanhar com o Leandro o andamento das correções e melhorias nas demais câmeras.",
+      "proxima_etapa": "Em andamento. Próxima etapa: acompanhar com o Leandro o andamento das correções e melhorias nas demais câmeras. Fechamento previsto para a primeira semana de janeiro (08/01).",
       "status": "em_andamento",
       "titulo": "Correções e melhorias pós-teste de intrusão",
       "id": "correcoes-intrusao",
