@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T11:46:30.000Z",
+  "atualizado_em": "2026-12-29T11:47:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -422,29 +422,29 @@
       "id": "cameras-ferramentaria",
       "titulo": "Verificar câmeras da ferramentaria e atualizar o inventário",
       "categoria": "Inventário",
-      "status": "a_fazer",
+      "status": "concluida",
       "prioridade": "media",
-      "progresso": 0,
+      "progresso": 100,
       "inicio": "2026-12-07",
       "prazo": "2026-12-09",
       "para": null,
       "foco_em": "2026-12-09",
-      "proxima_etapa": "Verificar as câmeras da ferramentaria e atualizar o inventário. Prazo: hoje, 09/12.",
+      "proxima_etapa": "Câmeras da ferramentaria verificadas e inventário atualizado. Baixa registrada em 29/12.",
       "etapas": [
         {
           "texto": "Verificar as câmeras da ferramentaria",
-          "feita": false,
-          "data": null
+          "feita": true,
+          "data": "2026-12-29"
         },
         {
-          "texto": "Atualizar o inventário",
-          "feita": false,
-          "data": null
+          "texto": "Atualizar o inventário (baixa registrada em 29/12; dia exato da conclusão não informado)",
+          "feita": true,
+          "data": "2026-12-29"
         }
       ],
       "criado_em": "2026-12-03T19:23:30.000Z",
-      "atualizado_em": "2026-12-09T11:37:00.000Z",
-      "concluida_em": null,
+      "atualizado_em": "2026-12-29T11:47:00.000Z",
+      "concluida_em": "2026-12-29",
       "setor": "Sustentação"
     },
     {
