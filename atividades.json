@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T11:47:30.000Z",
+  "atualizado_em": "2026-12-29T11:56:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -648,32 +648,28 @@
     },
     {
       "id": "inventario-colunas-produtos",
-      "titulo": "Inserir coluna e informações dos produtos no inventário de equipamentos",
+      "titulo": "Atualização do inventário de equipamentos (colunas e informações dos produtos)",
       "categoria": "Inventário",
       "setor": "Sustentação",
-      "status": "a_fazer",
+      "status": "em_andamento",
       "prioridade": "media",
       "progresso": 0,
       "inicio": "2026-12-09",
-      "prazo": "2026-12-09",
+      "prazo": null,
       "para": null,
-      "foco_em": "2026-12-09",
-      "proxima_etapa": "Amanhã (09/12): inserir a coluna e as informações dos produtos no arquivo de inventário de equipamentos. Entrega no mesmo dia.",
+      "foco_em": null,
+      "proxima_etapa": "Atividade contínua: o inventário é atualizado sempre que há mudança. Cada alteração, como a inserção de um produto novo, fica registrada abaixo com a data.",
       "etapas": [
         {
-          "texto": "Inserir a coluna de produtos no arquivo de inventário",
-          "feita": false,
-          "data": null
-        },
-        {
-          "texto": "Preencher as informações dos produtos",
-          "feita": false,
-          "data": null
+          "texto": "Tarefa passou a ser contínua; alterações no inventário passam a ser registradas aqui",
+          "feita": true,
+          "data": "2026-12-29"
         }
       ],
       "criado_em": "2026-12-08T23:10:00.000Z",
-      "atualizado_em": "2026-12-08T23:10:00.000Z",
-      "concluida_em": null
+      "atualizado_em": "2026-12-29T11:56:00.000Z",
+      "concluida_em": null,
+      "continua": true
     },
     {
       "id": "pull-pstor",

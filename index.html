@@ -207,7 +207,9 @@ footer { color: var(--muted); font-size: .8rem; }
     if (r.prioridade === 'alta' && aberta(r)) meta.append(el('span', 'chip bad', 'Prioridade alta'));
     if (r.setor) meta.append(el('span', null, r.setor));
     if (r.categoria) meta.append(el('span', null, r.categoria));
+    if (r.continua) meta.append(el('span', 'chip on', 'Atividade contínua'));
     box.append(meta);
+    if (r.continua) return cartaoContinuo(r, box);
     const p = prog(r);
     const bar = el('div', 'bar'); bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', 'Progresso ' + p + '%');
     const fill = el('i', s && s.cls === 'bad' ? 'bad' : ''); fill.style.width = p + '%'; bar.append(fill); box.append(bar);
@@ -238,6 +240,29 @@ footer { color: var(--muted); font-size: .8rem; }
       grupo('O que falta', falta, false);
       box.append(det);
     }
+    return box;
+  }
+  function cartaoContinuo(r, box) {
+    const reg = etapas(r).filter((e) => e.feita).sort((a, b) => String(b.data || '').localeCompare(String(a.data || '')));
+    const linha = el('div', 'row');
+    linha.append(el('span', null, 'Sem prazo: atualização contínua'));
+    if (reg.length && ehData(reg[0].data)) linha.append(el('span', null, 'Última alteração: ' + fData(reg[0].data)));
+    box.append(linha);
+    if (r.proxima_etapa) box.append(el('p', 'sit', 'Situação: ' + r.proxima_etapa));
+    const det = el('details', 'hist');
+    det.append(el('summary', null, 'Registro de alterações (' + reg.length + ')'));
+    if (!reg.length) det.append(el('div', 'grp', 'Nenhuma alteração registrada ainda.'));
+    else {
+      const ol = el('ol', 'steps');
+      reg.forEach((e) => {
+        const li = el('li', 'done');
+        li.append(el('span', 'mk', '•'));
+        li.append(el('span', null, (ehData(e.data) ? fCurta(e.data) + ' · ' : '') + e.texto));
+        ol.append(li);
+      });
+      det.append(ol);
+    }
+    box.append(det);
     return box;
   }
   function lista(id, rows, vazio) {
@@ -280,7 +305,7 @@ footer { color: var(--muted); font-size: .8rem; }
     const and = rows.filter((r) => r.status === 'em_andamento').length;
     const v7 = abertas.filter((r) => ehData(r.prazo) && r.prazo >= hoje && r.prazo <= em7).length;
     const atr = abertas.filter((r) => ehData(r.prazo) && r.prazo < hoje).length;
-    const progs = abertas.map((r) => Number(r.progresso)).filter(Number.isFinite);
+    const progs = abertas.filter((r) => !r.continua).map((r) => Number(r.progresso)).filter(Number.isFinite);
     const conc = rows.filter((r) => r.status === 'concluida' && ehData(String(r.concluida_em || '').slice(0, 10)) && r.concluida_em.slice(0, 10) >= ha30);
     const cp = conc.filter((r) => ehData(r.prazo));
     const noPrazo = cp.filter((r) => r.concluida_em.slice(0, 10) <= r.prazo).length;
