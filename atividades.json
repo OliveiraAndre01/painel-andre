@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T11:36:00.000Z",
+  "atualizado_em": "2026-12-29T11:38:30.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -794,7 +794,7 @@
       "id": "credenciais-hikcentral",
       "titulo": "Organização de credenciais no HikCentral (com o João Vitor)",
       "categoria": "Organização",
-      "setor": "Sustentação",
+      "setor": "Sistemas",
       "status": "a_fazer",
       "prioridade": "media",
       "progresso": 0,
@@ -816,7 +816,7 @@
         }
       ],
       "criado_em": "2026-12-29T11:35:00.000Z",
-      "atualizado_em": "2026-12-29T11:36:00.000Z",
+      "atualizado_em": "2026-12-29T11:38:30.000Z",
       "concluida_em": null
     }
   ]
