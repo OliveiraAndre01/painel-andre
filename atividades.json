@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T20:00:00.000Z",
+  "atualizado_em": "2026-12-30T20:01:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -302,9 +302,9 @@
       "setor": "Sustentação"
     },
     {
-      "atualizado_em": "2026-12-29T11:46:30.000Z",
+      "atualizado_em": "2026-12-30T20:01:00.000Z",
       "categoria": "Projeto",
-      "concluida_em": "2026-12-29",
+      "concluida_em": "2026-12-19",
       "criado_em": "2026-12-02T16:05:00.000Z",
       "etapas": [
         {
@@ -328,9 +328,9 @@
           "data": "2026-12-08"
         },
         {
-          "texto": "Disponibilizar o repositório para o time de comunicação montar o timelapse (baixa registrada em 29/12; dia exato da conclusão não informado)",
+          "texto": "Disponibilizar o repositório para o time de comunicação montar o timelapse",
           "feita": true,
-          "data": "2026-12-29"
+          "data": "2026-12-19"
         }
       ],
       "foco_em": "2026-12-09",
@@ -339,7 +339,7 @@
       "prazo": "2026-12-09",
       "prioridade": "media",
       "progresso": 100,
-      "proxima_etapa": "NVR virtualizado (FFmpeg) finalizado. Baixa registrada em 29/12.",
+      "proxima_etapa": "NVR virtualizado (FFmpeg) finalizado em 19/12.",
       "status": "concluida",
       "titulo": "Subir o NVR virtualizado (FFmpeg)",
       "id": "nvr-ffmpeg",
