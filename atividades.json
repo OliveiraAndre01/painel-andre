@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T13:18:30.000Z",
+  "atualizado_em": "2026-12-30T19:58:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -487,7 +487,7 @@
       "prazo": "2026-12-09",
       "para": "Augusto / Leandro",
       "foco_em": "2026-12-09",
-      "proxima_etapa": "As 6 câmeras foram inseridas no HikCentral por volta de 22/12 (data aproximada).",
+      "proxima_etapa": "As 6 câmeras foram inseridas no HikCentral em 18/12.",
       "etapas": [
         {
           "texto": "Solicitar em qual gravador estão as 6 câmeras",
@@ -510,14 +510,14 @@
           "data": "2026-12-07"
         },
         {
-          "texto": "Inserir as 6 câmeras no HikCentral (data aproximada: cerca de uma semana antes de 29/12)",
+          "texto": "Inserir as 6 câmeras no HikCentral",
           "feita": true,
-          "data": "2026-12-22"
+          "data": "2026-12-18"
         }
       ],
       "criado_em": "2026-12-04T10:23:00.000Z",
-      "atualizado_em": "2026-12-29T11:40:30.000Z",
-      "concluida_em": "2026-12-22",
+      "atualizado_em": "2026-12-30T19:58:00.000Z",
+      "concluida_em": "2026-12-18",
       "setor": "Projeto"
     },
     {
