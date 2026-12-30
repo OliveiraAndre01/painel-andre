@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T19:58:00.000Z",
+  "atualizado_em": "2026-12-30T20:00:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -531,7 +531,7 @@
       "prazo": "2026-12-09",
       "para": "Alex",
       "foco_em": "2026-12-09",
-      "proxima_etapa": "Nomes e posição das 14 câmeras novas da caldeiraria atualizados. Baixa registrada em 29/12.",
+      "proxima_etapa": "Nomes e posição das 14 câmeras novas da caldeiraria atualizados em 20/12.",
       "etapas": [
         {
           "texto": "Solicitar ao Alex a lista dos IPs por nome das câmeras",
@@ -549,14 +549,14 @@
           "data": "2026-12-07"
         },
         {
-          "texto": "Atualizar nomes e posição das 14 câmeras da caldeiraria (baixa registrada em 29/12; dia exato da conclusão não informado)",
+          "texto": "Atualizar nomes e posição das 14 câmeras da caldeiraria",
           "feita": true,
-          "data": "2026-12-29"
+          "data": "2026-12-20"
         }
       ],
       "criado_em": "2026-12-04T10:24:00.000Z",
-      "atualizado_em": "2026-12-29T11:45:00.000Z",
-      "concluida_em": "2026-12-29",
+      "atualizado_em": "2026-12-30T20:00:00.000Z",
+      "concluida_em": "2026-12-20",
       "setor": "Projeto"
     },
     {
