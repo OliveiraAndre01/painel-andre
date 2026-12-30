@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T13:18:30.000Z",
+  "atualizado_em": "2026-12-30T20:01:00.000Z",
   "atividades": [
     {
       "atualizado_em": "2026-12-02T16:21:00.000Z",
@@ -302,9 +302,9 @@
       "setor": "Sustentação"
     },
     {
-      "atualizado_em": "2026-12-29T11:46:30.000Z",
+      "atualizado_em": "2026-12-30T20:01:00.000Z",
       "categoria": "Projeto",
-      "concluida_em": "2026-12-29",
+      "concluida_em": "2026-12-19",
       "criado_em": "2026-12-02T16:05:00.000Z",
       "etapas": [
         {
@@ -328,9 +328,9 @@
           "data": "2026-12-08"
         },
         {
-          "texto": "Disponibilizar o repositório para o time de comunicação montar o timelapse (baixa registrada em 29/12; dia exato da conclusão não informado)",
+          "texto": "Disponibilizar o repositório para o time de comunicação montar o timelapse",
           "feita": true,
-          "data": "2026-12-29"
+          "data": "2026-12-19"
         }
       ],
       "foco_em": "2026-12-09",
@@ -339,7 +339,7 @@
       "prazo": "2026-12-09",
       "prioridade": "media",
       "progresso": 100,
-      "proxima_etapa": "NVR virtualizado (FFmpeg) finalizado. Baixa registrada em 29/12.",
+      "proxima_etapa": "NVR virtualizado (FFmpeg) finalizado em 19/12.",
       "status": "concluida",
       "titulo": "Subir o NVR virtualizado (FFmpeg)",
       "id": "nvr-ffmpeg",
@@ -487,7 +487,7 @@
       "prazo": "2026-12-09",
       "para": "Augusto / Leandro",
       "foco_em": "2026-12-09",
-      "proxima_etapa": "As 6 câmeras foram inseridas no HikCentral por volta de 22/12 (data aproximada).",
+      "proxima_etapa": "As 6 câmeras foram inseridas no HikCentral em 18/12.",
       "etapas": [
         {
           "texto": "Solicitar em qual gravador estão as 6 câmeras",
@@ -510,14 +510,14 @@
           "data": "2026-12-07"
         },
         {
-          "texto": "Inserir as 6 câmeras no HikCentral (data aproximada: cerca de uma semana antes de 29/12)",
+          "texto": "Inserir as 6 câmeras no HikCentral",
           "feita": true,
-          "data": "2026-12-22"
+          "data": "2026-12-18"
         }
       ],
       "criado_em": "2026-12-04T10:23:00.000Z",
-      "atualizado_em": "2026-12-29T11:40:30.000Z",
-      "concluida_em": "2026-12-22",
+      "atualizado_em": "2026-12-30T19:58:00.000Z",
+      "concluida_em": "2026-12-18",
       "setor": "Projeto"
     },
     {
@@ -531,7 +531,7 @@
       "prazo": "2026-12-09",
       "para": "Alex",
       "foco_em": "2026-12-09",
-      "proxima_etapa": "Nomes e posição das 14 câmeras novas da caldeiraria atualizados. Baixa registrada em 29/12.",
+      "proxima_etapa": "Nomes e posição das 14 câmeras novas da caldeiraria atualizados em 20/12.",
       "etapas": [
         {
           "texto": "Solicitar ao Alex a lista dos IPs por nome das câmeras",
@@ -549,14 +549,14 @@
           "data": "2026-12-07"
         },
         {
-          "texto": "Atualizar nomes e posição das 14 câmeras da caldeiraria (baixa registrada em 29/12; dia exato da conclusão não informado)",
+          "texto": "Atualizar nomes e posição das 14 câmeras da caldeiraria",
           "feita": true,
-          "data": "2026-12-29"
+          "data": "2026-12-20"
         }
       ],
       "criado_em": "2026-12-04T10:24:00.000Z",
-      "atualizado_em": "2026-12-29T11:45:00.000Z",
-      "concluida_em": "2026-12-29",
+      "atualizado_em": "2026-12-30T20:00:00.000Z",
+      "concluida_em": "2026-12-20",
       "setor": "Projeto"
     },
     {
